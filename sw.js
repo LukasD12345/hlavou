@@ -1,4 +1,4 @@
-const C='hlavou-a21559af',CORE=['./','index.html','manifest.webmanifest'],ICONS=['icon-180.png','icon-192.png','icon-512.png'];
+const C='hlavou-831d9efa',CORE=['./','index.html','manifest.webmanifest'],ICONS=['icon-180.png','icon-192.png','icon-512.png'];
 /* cache:'reload' obchází mezipaměť prohlížeče, jinak by se s novou verzí mohla uložit stará stránka */
 const get=u=>new Request(u,{cache:'reload'}),hit=(c,u)=>c.match(u,{ignoreSearch:true,ignoreVary:true});
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);await c.addAll(CORE.map(get));await Promise.allSettled(ICONS.map(u=>c.add(get(u))));await self.skipWaiting()})()));
