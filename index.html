@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8">
 <title>Hlavou</title>
-<meta name="claude:search" content="Hlavou je trénink počítání z hlavy, logiky, paměti a čtení grafů v češtině. Člověk řeší příklady v obtížnosti 1 až 10, učí se početní triky, zkouší simulaci přijímacího testu a sleduje svůj pokrok. Vypadá jako čtverečkovaný sešit s modrým perem. Podobné aplikacím Math Tricks a Elevate, brain training.">
+<meta name="claude:search" content="Hlavou je trénink počítání z hlavy, logiky, paměti a čtení grafů v češtině. Člověk řeší příklady v obtížnosti 1 až 10, učí se početní triky, zkouší simulaci přijímacího testu a sleduje svůj pokrok. Má i jednoduché německé příběhy s anglickým překladem a kartičky na slovíčka. Vypadá jako čtverečkovaný sešit s modrým perem. Podobné aplikacím Math Tricks a Elevate, brain training.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1d3fae">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Hlavou"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -25,7 +25,7 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}main>section{pa
 .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}.st{display:grid;gap:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--pen);color:#fff;font-weight:600;text-align:center}.btn.l{background:var(--soft);color:var(--pent)}.hero .btn{background:#fff;color:#1d3fae}.hero .btn.l{background:#3557c4;color:#fff}.btn:active{transform:translateY(1px)}.wide{width:100%}
 .btn[disabled]{opacity:.45;cursor:default}
-nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}nav div{max-width:640px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr)}nav button{display:grid;justify-items:center;gap:2px;padding:9px 2px 8px;font-size:13px;color:var(--mut)}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}nav [aria-current]{color:var(--pent);font-weight:600}
+nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}nav div{max-width:640px;margin:auto;display:grid;grid-template-columns:repeat(6,1fr)}nav button{display:grid;justify-items:center;gap:2px;padding:9px 2px 8px;font-size:13px;color:var(--mut)}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}nav [aria-current]{color:var(--pent);font-weight:600}
 body.play nav{display:none}body.play main{padding-bottom:0}
 .day .wrap{display:grid;gap:24px}.day{padding-block:34px!important;border-bottom:1px solid var(--ln)}
 .day .ex{font-size:clamp(44px,13vw,92px);font-weight:500;line-height:1;letter-spacing:-.03em;color:var(--pent)}.day .ex.t{font-size:26px;letter-spacing:0;line-height:1.35}.day .ex small{display:block;letter-spacing:0;margin-top:8px}
@@ -77,12 +77,22 @@ textarea{width:100%;min-height:80px;border:1px solid var(--mut);border-radius:10
 .tips{margin:0;padding-left:22px;display:grid;gap:6px}
 .ch .ha{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;font-weight:600}
 
+@media(max-width:374px){nav button{font-size:11.5px}}
+.rd{max-width:680px}.rd h1{hyphens:auto}.de{font-size:19px;line-height:1.65}.de .w{display:inline;border-bottom:2px solid var(--s1);font-weight:500}.de .w.e{border-color:var(--s2)}.par{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:16px 0;border-bottom:1px solid var(--ln)}
+details.en{grid-column:1/-1;color:var(--mut)}details.en summary{list-style:none;cursor:pointer;font-size:14px;font-weight:500;color:var(--pent);padding:8px 0}
+.say{width:44px;height:44px;border-radius:10px;background:var(--soft);color:var(--pent);display:grid;place-items:center;flex:none}.say svg{width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vo{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}.vo b{font-weight:600}.vo .tag{font-size:13px;color:var(--mut);margin-left:6px}
+#wb{position:fixed;inset:auto 0 calc(68px + env(safe-area-inset-bottom,0px));z-index:4;padding:0 12px;pointer-events:none}#wb>div{max-width:640px;margin:auto;background:var(--pen);color:#fff;border-radius:10px;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;pointer-events:auto}#wb small{color:#d3defd;display:block}#wb .say{background:#3557c4;color:#fff}
+.fc{width:100%;min-height:280px;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:24px 18px;display:grid;align-content:center;justify-items:center;gap:12px;text-align:center}.fc .f{font-size:clamp(26px,8vw,40px);font-weight:600;line-height:1.2;color:var(--pent);overflow-wrap:anywhere}.fc .g{font-size:21px;font-weight:500}.fc .x{font-size:17px;border-top:1px solid var(--ln);padding-top:12px;width:100%}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
 </style></head><body>
 <main id="app"></main>
 <nav aria-label="Hlavní"><div>
 <button data-tab="dnes"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Dnes</button>
 <button data-tab="trenink"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>Trénink</button>
 <button data-tab="triky"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500c1 1 1 1.500 1 2.500h6c0-1 0-1.500 1-2.500A6 6 0 0 0 12 3z"/></svg>Triky</button>
+<button data-tab="nemcina"><svg viewBox="0 0 24 24"><path d="M12 6v15M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 2 3-3 6-3 9-2V5c-3-1-6-1-9 1z"/></svg>Němčina</button>
 <button data-tab="hsg"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6"/></svg>HSG</button>
 <button data-tab="pokrok"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 15l5-5 4 3 6-8"/></svg>Pokrok</button>
 </div></nav>
@@ -516,28 +526,343 @@ const TR=[
 ];
 TR.forEach((t,i)=>t.id=i);
 
+/* Německé texty. === id|úroveň|název|anglicky|téma česky; odstavec německy, > anglicky; # shrnutí; * slovíčko|anglicky|česky|e (ekonomické).
+   [tvar|základ] v textu odkazuje na slovíčko, [slovo] stačí, když je tvar stejný. id a základ slovíčka neměň, drží se na nich pokrok kartiček. */
+const DE_SRC=[`=== monat|A2|Mein erster Monat in St. Gallen|My first month in St. Gallen|Student a jeho první rozpočet
+Ich heiße Tomas, bin neunzehn Jahre alt und komme aus Tschechien. Seit einem Monat wohne ich in St. Gallen. Hier studiere ich Wirtschaft. Mein Zimmer ist klein, aber ich habe ein großes Fenster. Am Morgen sehe ich die Berge und viele rote Dächer. Das ist schön. Weniger schön war mein erster Blick auf mein Konto.
+> My name is Tomas, I am nineteen years old and I come from the Czech Republic. I have been living in St. Gallen for a month. I study economics here. My room is small, but I have a big window. In the morning I see the mountains and many red roofs. That is beautiful. My first look at my bank account was less beautiful.
+Vor der Reise habe ich lange gearbeitet. Im Sommer war ich Kellner in einem Restaurant. Ich habe fast alles [gespart|sparen] und war sehr stolz. Meine Eltern [unterstützen] mich auch. Sie schicken mir jeden Monat Geld. Ich dachte: Das ist genug, ich bin fast reich! Dann bin ich in der Schweiz zum ersten Mal einkaufen gegangen.
+> Before the trip I worked for a long time. In the summer I was a waiter in a restaurant. I saved almost everything and was very proud. My parents support me too. They send me money every month. I thought: that is enough, I am almost rich! Then I went shopping in Switzerland for the first time.
+Im Supermarkt habe ich Brot, Käse, Tomaten, Kaffee und ein Stück Fleisch genommen. An der [Kasse] habe ich den [Preis] gehört und habe die Frau noch einmal gefragt. Sie hat gelächelt und gesagt: „Sie sind neu hier, oder?“ Ich habe bezahlt und bin langsam nach Hause gegangen. Das Fleisch war sehr gut. Aber ich habe es in sehr kleine Stücke geschnitten.
+> In the supermarket I took bread, cheese, tomatoes, coffee and a piece of meat. At the checkout I heard the price and asked the woman again. She smiled and said, “You are new here, aren’t you?” I paid and walked home slowly. The meat was very good. But I cut it into very small pieces.
+Ich wohne mit zwei anderen Studenten zusammen. Lea kommt aus Bern und studiert Jura. Marco kommt aus Italien und kocht jeden Abend Nudeln. Am zweiten Abend haben wir zusammen gegessen, und ich habe von meinem [Einkauf] erzählt. Marco hat gelacht. Lea hat nicht gelacht. Sie hat einen Stift geholt und gefragt: „Hast du ein [Budget]?“
+> I live together with two other students. Lea comes from Bern and studies law. Marco comes from Italy and cooks pasta every evening. On the second evening we ate together, and I told them about my shopping. Marco laughed. Lea did not laugh. She got a pen and asked, “Do you have a budget?”
+Ich hatte kein Budget. Ich hatte nur eine Zahl im Kopf und viel Hoffnung. Lea hat ein Blatt Papier auf den Tisch gelegt und zwei Spalten gemacht. Links hat sie „[Einnahmen|Einnahme]“ geschrieben, rechts „[Ausgaben|Ausgabe]“. Links stand am Ende nur eine Zeile: 1600 Franken im Monat. Rechts wurde die Liste immer länger.
+> I did not have a budget. I only had a number in my head and a lot of hope. Lea put a sheet of paper on the table and made two columns. On the left she wrote “income”, on the right “expenses”. In the end there was only one line on the left: 1,600 francs a month. On the right the list got longer and longer.
+Die [Miete] kostet 700 Franken. Für das Essen brauche ich ungefähr 400 Franken. Dazu kommen das Telefon, der Bus, die Bücher und die [Versicherung]. „Und was machst du am Wochenende?“, hat Lea gefragt. „Ich möchte Ski fahren“, habe ich gesagt. Marco hat wieder gelacht. Lea hat eine große Zahl geschrieben und einen Kreis um sie gemacht.
+> The rent costs 700 francs. For food I need about 400 francs. Then there are the phone, the bus, the books and the insurance. “And what do you do at the weekend?” Lea asked. “I would like to go skiing,” I said. Marco laughed again. Lea wrote a big number and drew a circle around it.
+Am Ende haben wir gerechnet. Meine Ausgaben waren 150 Franken höher als meine Einnahmen. „Das ist ein [Defizit]“, hat Lea gesagt. „Du kannst jetzt zwei Dinge tun. Du kannst weniger [ausgeben], oder du kannst mehr [verdienen].“ Das war sehr einfach. Im ersten Semester lernen wir das auch an der Universität, aber dort dauert es länger.
+> At the end we did the maths. My expenses were 150 francs higher than my income. “That is a deficit,” Lea said. “You can do two things now. You can spend less, or you can earn more.” That was very simple. We also learn that at the university in the first semester, but there it takes longer.
+Zuerst wollte ich weniger ausgeben. Ich habe eine [Regel] gemacht: Ich gehe nie [hungrig] einkaufen. Das klingt komisch, aber es funktioniert. Außerdem schreibe ich immer eine Liste. Kurz vor dem Abend sind manche Produkte [billiger|billig]. Dann kaufe ich Brot und Gemüse. Marco kocht, Lea und ich waschen ab. Zu dritt ist das Essen viel [günstiger|günstig] als allein.
+> First I wanted to spend less. I made a rule: I never go shopping when I am hungry. That sounds funny, but it works. I also always write a list. Shortly before the evening some products are cheaper. Then I buy bread and vegetables. Marco cooks, Lea and I do the dishes. For three people food is much cheaper than alone.
+Danach habe ich Arbeit gesucht. Das war nicht leicht, denn mein Deutsch ist noch nicht perfekt. Drei Cafés haben Nein gesagt. Im vierten Café hat die [Chefin] gefragt: „Können Sie gut rechnen?“ Ich habe gesagt: „Ja, das übe ich jeden Tag.“ Sie hat mir fünf Preise gesagt, und ich habe sie im Kopf addiert. Es hat vier Sekunden gedauert. Am Samstag konnte ich anfangen.
+> After that I looked for work. That was not easy, because my German is not perfect yet. Three cafés said no. In the fourth café the boss asked, “Are you good at maths?” I said, “Yes, I practise that every day.” She told me five prices and I added them up in my head. It took four seconds. I was able to start on Saturday.
+Jetzt arbeite ich jeden Samstag sechs Stunden. Der [Lohn] ist gut, und manchmal bekomme ich auch [Trinkgeld]. Aber etwas anderes ist noch wichtiger. Im Café muss ich den ganzen Tag Deutsch sprechen. Die Leute in St. Gallen sprechen Schweizerdeutsch, und am Anfang habe ich fast nichts verstanden. Jetzt verstehe ich schon „Grüezi“, „Merci“ und „Zahlen, bitte“.
+> Now I work six hours every Saturday. The wage is good, and sometimes I also get a tip. But something else is even more important. In the café I have to speak German all day. The people in St. Gallen speak Swiss German, and at the beginning I understood almost nothing. Now I already understand “Grüezi” (hello), “Merci” (thank you) and “The bill, please”.
+Gestern war der letzte Tag im Monat. Wir haben wieder am Küchentisch gesessen, und ich habe alle [Rechnungen|Rechnung] geholt. Lea hat gelesen, und ich habe gerechnet. Am Ende waren noch 90 Franken [übrig]. Neunzig Franken! Marco hat geklatscht. Ich habe das Geld sofort auf mein [Sparkonto] gelegt.
+> Yesterday was the last day of the month. We sat at the kitchen table again and I got all the bills. Lea read and I did the maths. In the end there were still 90 francs left over. Ninety francs! Marco clapped. I immediately put the money into my savings account.
+„Und was machst du mit dem Geld?“, hat Lea gefragt. Ich habe aus dem Fenster gesehen. Auf den Bergen lag der erste Schnee. „Ich warte noch zwei Monate“, habe ich gesagt. „Dann fahre ich Ski.“ Lea hat den Stift genommen, die große Zahl mit dem Kreis gesucht und daneben geschrieben: „Januar“. Zum ersten Mal hat auch sie gelacht.
+> “And what will you do with the money?” Lea asked. I looked out of the window. The first snow was lying on the mountains. “I will wait two more months,” I said. “Then I will go skiing.” Lea took the pen, looked for the big number with the circle and wrote next to it: “January”. For the first time she laughed too.
+# Tomas studiert in St. Gallen und hat zu wenig Geld.
+# Seine Mitbewohnerin Lea macht mit ihm ein Budget: Die Ausgaben sind höher als die Einnahmen.
+# Er kauft klüger ein und arbeitet am Samstag in einem Café.
+# Am Ende des Monats hat er 90 Franken übrig und spart sie für das Skifahren.
+* sparen|to save (money)|šetřit
+* unterstützen|to support|podporovat
+* die Kasse, -n|checkout, cash register|pokladna|e
+* der Preis, -e|price|cena|e
+* der Einkauf, Einkäufe|shopping, purchase|nákup|e
+* das Budget, -s|budget|rozpočet|e
+* die Einnahme, -n|income, revenue|příjem|e
+* die Ausgabe, -n|expense|výdaj|e
+* die Miete, -n|rent|nájem|e
+* die Versicherung, -en|insurance|pojištění|e
+* das Defizit, -e|deficit|schodek, deficit|e
+* ausgeben|to spend (money)|utratit|e
+* verdienen|to earn|vydělávat|e
+* die Regel, -n|rule|pravidlo
+* hungrig|hungry|hladový
+* billig|cheap|levný|e
+* günstig|good value, inexpensive|výhodný, levný|e
+* die Chefin, -nen|(female) boss|šéfová
+* der Lohn, Löhne|wage, pay|mzda|e
+* das Trinkgeld, -er|tip|spropitné|e
+* die Rechnung, -en|bill, invoice|účet, faktura|e
+* übrig|left over|zbylý
+* das Sparkonto, Sparkonten|savings account|spořicí účet|e`,
+`=== kasse|A2|Das Geheimnis der Kasse|The secret of the cash register|Detektivka z malé kavárny
+Frau Keller hat ein kleines Café in der Altstadt. Es heißt „Mondschein“. Das Café hat acht Tische, eine alte Kaffeemaschine und eine noch ältere Kasse. Drei Personen arbeiten dort: Nora, Emil und Paul. Der Kuchen ist berühmt, und am Wochenende ist jeder Platz [besetzt]. Alles war gut, bis zum ersten Montag im November.
+> Mrs Keller has a small café in the old town. It is called “Moonlight”. The café has eight tables, an old coffee machine and an even older cash register. Three people work there: Nora, Emil and Paul. The cake is famous, and at the weekend every seat is taken. Everything was fine until the first Monday in November.
+Am Abend hat Frau Keller wie immer das Geld gezählt. In der Kasse waren 27 Euro zu wenig. „Das ist ein [Fehler]“, dachte sie. „Ich bin müde.“ Sie hat noch einmal gezählt. Es [fehlten|fehlen] wieder 27 Euro. Am Dienstag fehlten 18 Euro, am Mittwoch 45 Euro. Am Donnerstag war alles richtig. Am Freitag fehlten 63 Euro.
+> In the evening Mrs Keller counted the money as always. There were 27 euros too few in the register. “That is a mistake,” she thought. “I am tired.” She counted once more. Again 27 euros were missing. On Tuesday 18 euros were missing, on Wednesday 45 euros. On Thursday everything was right. On Friday 63 euros were missing.
+Frau Keller konnte nicht schlafen. Hatte sie einen [Dieb] im Café? Nora arbeitet seit zehn Jahren bei ihr. Emil ist der Sohn ihrer besten Freundin. Paul ist neu, aber er ist immer pünktlich und freundlich. Sie wollte niemanden [verdächtigen]. Aber sie musste an alle drei denken, und das war ein schlechtes Gefühl.
+> Mrs Keller could not sleep. Did she have a thief in the café? Nora has worked for her for ten years. Emil is the son of her best friend. Paul is new, but he is always on time and friendly. She did not want to suspect anyone. But she had to think of all three, and that was a bad feeling.
+Am Samstag kam ihre Enkelin Mia zu Besuch. Mia ist siebzehn und liebt Zahlen. Sie trinkt im Café immer eine heiße Schokolade und löst dabei [Rätsel]. „Oma, du siehst traurig aus“, sagte sie. Frau Keller erzählte ihr alles. Mia stellte die Tasse weg. „Das ist besser als mein Rätsel“, sagte sie. „Zeig mir bitte die Zahlen.“
+> On Saturday her granddaughter Mia came to visit. Mia is seventeen and loves numbers. In the café she always drinks a hot chocolate and solves puzzles while doing so. “Grandma, you look sad,” she said. Mrs Keller told her everything. Mia put the cup away. “This is better than my puzzle,” she said. “Please show me the numbers.”
+Mia schrieb die Zahlen auf eine Serviette: 27, 18, 45, 0, 63. Sie sah sie lange an. Dann lächelte sie. „Oma, ein Dieb nimmt zwanzig Euro oder fünfzig Euro. Er nimmt [Scheine|Schein]. Aber diese Zahlen sind komisch. Siehst du es?“ Frau Keller sah nichts. „Man kann alle Zahlen durch neun [teilen]“, sagte Mia.
+> Mia wrote the numbers on a napkin: 27, 18, 45, 0, 63. She looked at them for a long time. Then she smiled. “Grandma, a thief takes twenty euros or fifty euros. He takes notes. But these numbers are strange. Do you see it?” Mrs Keller saw nothing. “You can divide all the numbers by nine,” said Mia.
+„Und was bedeutet das?“, fragte Frau Keller. „Vielleicht ist niemand ein Dieb“, sagte Mia. „Stell dir vor, ein Gast bezahlt 14 Euro. Jemand schreibt aber 41 in das Buch. Die Ziffern sind [vertauscht|vertauschen]. Wie groß ist der [Unterschied]?“ Frau Keller rechnete. „Siebenundzwanzig“, sagte sie leise. „Wie am Montag!“
+> “And what does that mean?” asked Mrs Keller. “Maybe nobody is a thief,” said Mia. “Imagine a guest pays 14 euros. But somebody writes 41 in the book. The digits are swapped. How big is the difference?” Mrs Keller did the maths. “Twenty-seven,” she said quietly. “Like on Monday!”
+Mia erklärte es weiter. „Wenn man zwei Ziffern vertauscht, ist der Unterschied immer eine Zahl aus der Neunerreihe. Bei 13 und 31 sind es 18. Bei 27 und 72 sind es 45. Das ist ein alter Trick aus der [Buchhaltung].“ Frau Keller holte das große [Kassenbuch]. „Dann suchen wir jetzt keinen Dieb“, sagte sie. „Wir suchen vertauschte Zahlen.“
+> Mia explained further. “If you swap two digits, the difference is always a number from the nine times table. For 13 and 31 it is 18. For 27 and 72 it is 45. That is an old trick from bookkeeping.” Mrs Keller fetched the big cash book. “Then we are not looking for a thief now,” she said. “We are looking for swapped numbers.”
+Sie arbeiteten den ganzen Abend. Auf der einen Seite lagen die [Quittungen|Quittung] von den Tischen, auf der anderen Seite lag das Kassenbuch. Mia las laut vor, und Frau Keller [verglich|vergleichen] die Zahlen. Nach einer halben Stunde rief sie: „Hier! Tisch vier, Montag. Auf der Quittung stehen 14 Euro, im Buch stehen 41!“
+> They worked all evening. On one side lay the receipts from the tables, on the other side lay the cash book. Mia read aloud and Mrs Keller compared the numbers. After half an hour she called, “Here! Table four, Monday. The receipt says 14 euros, the book says 41!”
+Sie fanden auch die anderen Fehler. Alle waren in der gleichen blauen Schrift. Es war die Schrift von Paul. „Aber warum?“, fragte Frau Keller. „Er ist doch so [sorgfältig].“ Mia dachte nach. „Und warum war am Donnerstag alles richtig?“ Frau Keller sah auf den Plan an der Wand. Am Donnerstag hatte Paul frei.
+> They found the other mistakes too. All of them were in the same blue handwriting. It was Paul’s handwriting. “But why?” asked Mrs Keller. “He is so careful.” Mia thought about it. “And why was everything right on Thursday?” Mrs Keller looked at the schedule on the wall. On Thursday Paul had the day off.
+Am Montag sprach Frau Keller mit Paul. Sie war nicht böse, nur neugierig. Paul wurde rot. „Ich komme aus den Niederlanden“, sagte er. „Mein Deutsch ist gut, aber die Zahlen sind schwer, wenn es laut ist. Nein, Moment, das ist keine gute [Ausrede]. Auf Niederländisch sagt man auch vierundzwanzig, also zuerst die Vier. Ich habe eine andere Schwierigkeit: Ich habe Dyskalkulie. Ich vertausche oft Ziffern. Ich hatte Angst und habe nichts gesagt.“
+> On Monday Mrs Keller spoke to Paul. She was not angry, only curious. Paul turned red. “I come from the Netherlands,” he said. “My German is good, but numbers are hard when it is loud. No, wait, that is not a good excuse. In Dutch you also say four-and-twenty, so the four comes first. I have a different difficulty: I have dyscalculia. I often swap digits. I was afraid and said nothing.”
+Frau Keller war einen Moment still. Dann lachte sie, denn sie war so [erleichtert]. „Paul, ich habe eine Woche lang nicht geschlafen! Ich dachte, jemand [stiehlt|stehlen] mein Geld. Es hat nie Geld gefehlt. Die Kasse war richtig, nur das Buch war falsch.“ Paul lachte auch, aber nur ein bisschen. „Muss ich jetzt gehen?“, fragte er.
+> Mrs Keller was silent for a moment. Then she laughed because she was so relieved. “Paul, I have not slept for a week! I thought somebody was stealing my money. Money was never missing. The register was right, only the book was wrong.” Paul laughed too, but only a little. “Do I have to go now?” he asked.
+„Gehen? Nein“, sagte Frau Keller. „Aber die alte Kasse muss gehen.“ Eine Woche später stand eine neue Kasse im Café. Man muss keine Zahlen mehr schreiben, man drückt nur auf ein Bild. Paul macht jetzt keine Fehler mehr, und seine [Gäste|Gast] lieben ihn. Die neue Kasse war [teuer], aber das [Vertrauen] im Café ist mehr wert.
+> “Go? No,” said Mrs Keller. “But the old register has to go.” A week later there was a new register in the café. You no longer have to write numbers, you just press a picture. Paul makes no more mistakes now, and his guests love him. The new register was expensive, but the trust in the café is worth more.
+Und Mia? Sie bekommt jetzt jeden Samstag ihre heiße Schokolade [kostenlos]. An der Wand hängt die Serviette mit den fünf Zahlen in einem kleinen Rahmen. Manchmal fragen Gäste, was die Zahlen bedeuten. Dann sagt Frau Keller: „Das ist ein Rätsel. Wer es löst, bekommt ein Stück Kuchen.“
+> And Mia? She now gets her hot chocolate for free every Saturday. On the wall hangs the napkin with the five numbers in a small frame. Sometimes guests ask what the numbers mean. Then Mrs Keller says, “That is a puzzle. Whoever solves it gets a piece of cake.”
+# In einem Café fehlt am Abend Geld, und Frau Keller hat Angst vor einem Dieb.
+# Ihre Enkelin Mia sieht: Man kann alle Beträge durch neun teilen. Also hat jemand Ziffern vertauscht.
+# Der Kellner Paul hat Dyskalkulie und hat falsche Zahlen in das Buch geschrieben.
+# Niemand hat gestohlen. Das Café bekommt eine neue Kasse, und Paul bleibt.
+* besetzt|taken, occupied|obsazený
+* der Fehler, -|mistake|chyba
+* fehlen|to be missing|chybět
+* der Dieb, -e|thief|zloděj
+* verdächtigen|to suspect|podezírat
+* das Rätsel, -|puzzle, riddle|hádanka
+* der Schein, -e|banknote|bankovka|e
+* teilen|to divide, to share|dělit
+* vertauschen|to swap, to mix up|prohodit
+* der Unterschied, -e|difference|rozdíl
+* die Buchhaltung|bookkeeping, accounting|účetnictví|e
+* das Kassenbuch, Kassenbücher|cash book|pokladní kniha|e
+* die Quittung, -en|receipt|účtenka, stvrzenka|e
+* vergleichen|to compare|porovnávat
+* sorgfältig|careful|pečlivý
+* die Ausrede, -n|excuse|výmluva
+* erleichtert|relieved|s úlevou, ulevilo se mu
+* stehlen|to steal|krást
+* der Gast, Gäste|guest, customer|host
+* teuer|expensive|drahý|e
+* das Vertrauen|trust|důvěra
+* kostenlos|free of charge|zdarma|e`,
+`=== brueder|B1|Zwei Brüder und ein Streit|Two brothers and a quarrel|Skutečný příběh značek Adidas a Puma
+Herzogenaurach ist eine kleine Stadt in Bayern. Es gibt dort alte Häuser, einen Fluss und viel Ruhe. Trotzdem kennt fast jeder Mensch auf der Welt zwei Namen aus dieser Stadt: Adidas und Puma. Beide [Firmen|Firma] kommen von hier. Und beide gibt es nur, weil zwei Brüder nicht mehr miteinander sprechen wollten.
+> Herzogenaurach is a small town in Bavaria. There are old houses, a river and a lot of quiet there. Still, almost everyone in the world knows two names from this town: Adidas and Puma. Both companies come from here. And both exist only because two brothers no longer wanted to speak to each other.
+Die Brüder hießen Rudolf und Adolf Dassler. Rudolf nannte man Rudi, Adolf nannte man Adi. Nach dem Ersten Weltkrieg waren die Menschen arm, und es gab wenig Arbeit. Adi machte trotzdem Schuhe. Er war ein ruhiger Mann und probierte gern neue Ideen aus. Er wollte für jeden Sport den richtigen Schuh machen.
+> The brothers were called Rudolf and Adolf Dassler. Rudolf was called Rudi, Adolf was called Adi. After the First World War people were poor and there was little work. Adi made shoes anyway. He was a quiet man and liked to try out new ideas. He wanted to make the right shoe for every sport.
+Rudi war ganz anders. Er sprach gern und viel, und er konnte sehr gut [verkaufen]. Zusammen waren sie ein perfektes Team: Adi [entwickelte|entwickeln] die Schuhe, und Rudi fand die [Kunden|Kunde]. Ihre gemeinsame Firma hieß „Gebrüder Dassler“. Das Geschäft lief gut, und bald hatten sie eine richtige [Fabrik].
+> Rudi was completely different. He liked to talk a lot, and he was very good at selling. Together they were a perfect team: Adi developed the shoes and Rudi found the customers. Their joint company was called “Dassler Brothers”. Business went well and soon they had a real factory.
+Im Jahr 1936 waren die Olympischen Spiele in Berlin. Der Star war ein Läufer aus den USA: Jesse Owens. Er gewann vier Goldmedaillen, und er trug Schuhe von den Brüdern Dassler. Das war die beste [Werbung], die man sich denken kann. Aber es war auch eine dunkle Zeit. In Deutschland regierten die Nationalsozialisten, und beide Brüder waren in der Partei. Auch das gehört zu der Geschichte.
+> In 1936 the Olympic Games were in Berlin. The star was a runner from the USA: Jesse Owens. He won four gold medals, and he wore shoes made by the Dassler brothers. That was the best advertising you can imagine. But it was also a dark time. The National Socialists ruled in Germany, and both brothers were in the party. That is part of the story too.
+Dann kam der Krieg, und in der Familie wurde es immer schwieriger. Beide Familien wohnten in einem Haus, aber die Frauen verstanden sich nicht gut. Rudi musste zur Armee, Adi durfte zu Hause bleiben. Nach dem Krieg kam Rudi für einige Zeit ins Gefängnis. Er glaubte, dass sein Bruder daran [schuld] war. War das wahr? Bis heute weiß es niemand genau.
+> Then the war came, and things got more and more difficult in the family. Both families lived in one house, but the wives did not get on well. Rudi had to join the army, Adi was allowed to stay at home. After the war Rudi went to prison for some time. He believed that his brother was to blame for it. Was that true? To this day nobody knows exactly.
+1948 war es zu Ende. Die Brüder [trennten|trennen] sich und teilten alles: die Gebäude, die Maschinen und die [Mitarbeiter]. Ungefähr zwei Drittel der Leute gingen mit Adi, ein Drittel ging mit Rudi. Rudi zog auf die andere Seite des Flusses. Seine neue Firma hieß zuerst „Ruda“, von Rudolf Dassler. Später fand er einen besseren Namen: Puma.
+> In 1948 it was over. The brothers separated and divided everything: the buildings, the machines and the employees. About two thirds of the people went with Adi, one third went with Rudi. Rudi moved to the other side of the river. His new company was first called “Ruda”, from Rudolf Dassler. Later he found a better name: Puma.
+Adi machte es genauso. Er nahm „Adi“ und die ersten drei Buchstaben von „Dassler“. So [entstand|entstehen] 1949 der Name Adidas. Jetzt gab es in einer kleinen Stadt zwei große Sportfirmen. Sie machten fast das gleiche Produkt, und jede wollte besser sein als die andere. So einen Kampf nennt man in der Wirtschaft [Konkurrenz] oder [Wettbewerb].
+> Adi did the same. He took “Adi” and the first three letters of “Dassler”. This is how the name Adidas came about in 1949. Now there were two big sports companies in one small town. They made almost the same product, and each wanted to be better than the other. In business, a fight like this is called competition or rivalry.
+Der Streit war nicht nur im Büro. Er war in der ganzen Stadt. Wer bei Adidas arbeitete, ging nicht in das gleiche Gasthaus wie die Leute von Puma. Es gab verschiedene Bäcker und verschiedene Friseure. Wenn man einen fremden Menschen traf, sah man zuerst nach unten, auf seine Schuhe. Erst dann wusste man, ob man mit ihm sprechen wollte. Deshalb bekam Herzogenaurach einen lustigen Namen: die Stadt des [gesenkten|gesenkt] Blicks.
+> The quarrel was not only in the office. It was in the whole town. If you worked for Adidas, you did not go to the same pub as the people from Puma. There were different bakers and different hairdressers. When you met a stranger, you first looked down at their shoes. Only then did you know whether you wanted to talk to them. That is why Herzogenaurach got a funny name: the town of the lowered gaze.
+Die Konkurrenz machte beide Firmen schneller und [kreativer|kreativ]. 1954 spielte Deutschland im Finale der Fußball-Weltmeisterschaft gegen Ungarn. Es regnete stark, und der Platz war nass. Die deutschen Spieler hatten Schuhe von Adidas. Unter diesen Schuhen konnte man die Stollen wechseln: kurze für trockenes Wetter, lange für Regen. Deutschland gewann 3:2, und Adi wurde berühmt.
+> The competition made both companies faster and more creative. In 1954 Germany played against Hungary in the final of the football World Cup. It was raining heavily and the pitch was wet. The German players had Adidas shoes. You could change the studs under these shoes: short ones for dry weather, long ones for rain. Germany won 3–2 and Adi became famous.
+Auch Puma hatte gute Ideen. Vor der Weltmeisterschaft 1970 machten die zwei Firmen eine Absprache: Niemand sollte Pelé bezahlen, den besten Spieler der Welt. Er war einfach zu bekannt, und der [Kampf] um ihn wäre zu teuer. Aber Puma [hielt|halten] sich nicht daran. Pelé bekam einen [Vertrag] und spielte in Schuhen von Puma. Bei Adidas war man sehr [wütend].
+> Puma had good ideas too. Before the 1970 World Cup the two companies made an agreement: nobody was to pay Pelé, the best player in the world. He was simply too famous, and the fight over him would be too expensive. But Puma did not stick to it. Pelé got a contract and played in Puma shoes. At Adidas people were very angry.
+Rudi starb 1974, Adi starb 1978. Beide liegen auf dem gleichen Friedhof, aber nicht zusammen. Ihre Gräber sind an zwei verschiedenen Enden, so weit wie möglich voneinander weg. Heute gehören die Firmen nicht mehr der Familie. Man kann ihre [Aktien|Aktie] an der [Börse] kaufen, auch beide gleichzeitig. Das hätte den Brüdern sicher nicht gefallen.
+> Rudi died in 1974, Adi died in 1978. Both lie in the same cemetery, but not together. Their graves are at two different ends, as far away from each other as possible. Today the companies no longer belong to the family. You can buy their shares on the stock exchange, even both at the same time. The brothers would surely not have liked that.
+Was kann man aus dieser Geschichte lernen? Vielleicht zwei Dinge. Konkurrenz kann sehr gut sein, denn sie bringt neue Ideen und bessere Produkte. Aber sie hat auch einen Preis. Zwei Brüder haben zwei [Marken|Marke] geschaffen, die jeder kennt. Einen Bruder haben sie dabei verloren.
+> What can you learn from this story? Maybe two things. Competition can be very good, because it brings new ideas and better products. But it also has a price. Two brothers created two brands that everyone knows. In doing so, each of them lost a brother.
+# Rudolf und Adolf Dassler hatten zusammen eine Schuhfabrik in Herzogenaurach.
+# Nach einem Streit trennten sie sich 1948. So entstanden Puma und Adidas.
+# Die ganze Stadt war geteilt, und die Leute sahen zuerst auf die Schuhe.
+# Die Konkurrenz machte beide Marken groß, aber die Brüder blieben Feinde.
+* die Firma, Firmen|company|firma|e
+* verkaufen|to sell|prodávat|e
+* entwickeln|to develop|vyvíjet
+* der Kunde, -n|customer|zákazník|e
+* die Fabrik, -en|factory|továrna|e
+* die Werbung|advertising|reklama|e
+* schuld|to blame, at fault|vinen
+* trennen|to separate|oddělit, rozejít se
+* der Mitarbeiter, -|employee|zaměstnanec|e
+* entstehen|to come into being, to arise|vzniknout
+* die Konkurrenz|competition, rivals|konkurence|e
+* der Wettbewerb, -e|competition, contest|soutěž, konkurence|e
+* gesenkt|lowered|sklopený
+* kreativ|creative|kreativní
+* der Kampf, Kämpfe|fight|boj
+* halten|to hold; sich halten an: to stick to|držet; sich halten an: dodržet
+* der Vertrag, Verträge|contract|smlouva|e
+* wütend|angry, furious|rozzuřený
+* die Aktie, -n|share, stock|akcie|e
+* die Börse, -n|stock exchange|burza|e
+* die Marke, -n|brand|značka|e`];
+DE_SRC.push(`=== migros|B1|Der Mann mit den fünf Lastwagen|The man with the five trucks|Jak vznikl obchod Migros
+Wer in der Schweiz lebt, kennt das große orange M. Es steht an vielen Straßen, an Bahnhöfen und in kleinen Städten. Das M bedeutet Migros. Heute ist Migros ein Riese mit vielen Supermärkten. Aber am Anfang gab es keinen einzigen Laden. Es gab nur fünf Lastwagen, sechs Produkte und einen Mann, der gern Streit hatte.
+> Anyone who lives in Switzerland knows the big orange M. It stands on many streets, at railway stations and in small towns. The M means Migros. Today Migros is a giant with many supermarkets. But at the beginning there was not a single shop. There were only five trucks, six products and one man who liked an argument.
+Der Mann hieß Gottlieb Duttweiler. Seine Freunde nannten ihn „Dutti“. Er wurde 1888 in Zürich geboren. Als junger Mann arbeitete er im [Handel]. Er kaufte und verkaufte Kaffee, Fett und andere [Waren|Ware] und wurde schnell reich. Doch nach dem Ersten Weltkrieg [fielen|fallen] die Preise stark. Duttweiler verlor fast alles, was er hatte.
+> The man was called Gottlieb Duttweiler. His friends called him “Dutti”. He was born in Zurich in 1888. As a young man he worked in trade. He bought and sold coffee, fat and other goods and quickly became rich. But after the First World War prices fell sharply. Duttweiler lost almost everything he had.
+Er ging mit seiner Frau Adele nach Brasilien und wollte dort Kaffee anbauen. Auch das [klappte|klappen] nicht, und die beiden kamen zurück in die Schweiz. Duttweiler war jetzt Mitte dreißig und musste neu anfangen. Viele Menschen sind nach zwei großen [Verlusten|Verlust] sehr vorsichtig. Er war es nicht.
+> He went to Brazil with his wife Adele and wanted to grow coffee there. That did not work out either, and the two came back to Switzerland. Duttweiler was now in his mid-thirties and had to start again. Many people are very careful after two big losses. He was not.
+In Zürich sah er ein Problem. Lebensmittel waren teuer, und viele Familien hatten wenig Geld. Duttweiler kannte den Handel sehr gut. Er wusste, was der Kaffee am Hafen kostete und was er im Laden kostete. Dazwischen gab es viele [Händler], und jeder wollte etwas verdienen. „Das geht auch einfacher“, dachte er.
+> In Zurich he saw a problem. Food was expensive, and many families had little money. Duttweiler knew the trade very well. He knew what coffee cost at the port and what it cost in the shop. In between there were many dealers, and each of them wanted to earn something. “It can be done more simply,” he thought.
+Seine Idee war klar: direkt einkaufen, schnell verkaufen und nur einen kleinen [Gewinn] nehmen. Ein Laden kostet Miete, also brauchte er keinen Laden. Im August 1925 fuhren fünf Lastwagen durch Zürich. Sie hielten an 178 Orten. Auf jedem Wagen gab es nur sechs Produkte: Kaffee, Reis, Zucker, Nudeln, Kokosfett und Seife.
+> His idea was clear: buy directly, sell fast and take only a small profit. A shop costs rent, so he did not need a shop. In August 1925 five trucks drove through Zurich. They stopped at 178 places. On every truck there were only six products: coffee, rice, sugar, pasta, coconut fat and soap.
+Man kann den Trick leicht [berechnen]. Stell dir vor, ein Laden verdient an einem Paket Kaffee einen Franken und verkauft zehn Pakete am Tag. Das sind zehn Franken. Der Lastwagen verdient nur zwanzig Rappen, aber er verkauft hundert Pakete. Das sind zwanzig Franken. Der Preis ist niedriger, und der Gewinn ist trotzdem höher. Die [Menge] macht den Unterschied.
+> The trick is easy to calculate. Imagine a shop earns one franc on a packet of coffee and sells ten packets a day. That is ten francs. The truck earns only twenty rappen, but it sells a hundred packets. That is twenty francs. The price is lower and the profit is still higher. The quantity makes the difference.
+Die Kunden kamen sofort. Sie standen auf der Straße und warteten auf den Wagen. Andere Leute waren gar nicht froh. Die kleinen Läden hatten Angst um ihr Geschäft. Bald wollten auch viele große Firmen nicht mehr mit Duttweiler arbeiten. Sie [lieferten|liefern] ihm keine Waren. So etwas nennt man einen [Boykott].
+> The customers came at once. They stood in the street and waited for the truck. Other people were not happy at all. The small shops were afraid for their business. Soon many big companies no longer wanted to work with Duttweiler either. They did not deliver any goods to him. This is called a boycott.
+Was macht man, wenn niemand liefern will? Duttweiler [antwortete|antworten] auf seine Art: Er machte die Produkte selbst. 1928 kaufte er eine Firma in Meilen am Zürichsee. Dort [stellte|herstellen] man Saft und Konserven her. Danach kamen immer mehr eigene Fabriken dazu. Der Boykott sollte Migros [schwach] machen, aber er machte Migros stark.
+> What do you do when nobody wants to deliver? Duttweiler answered in his own way: he made the products himself. In 1928 he bought a company in Meilen on Lake Zurich. Juice and canned food were produced there. After that more and more of its own factories were added. The boycott was meant to make Migros weak, but it made Migros strong.
+Duttweiler hatte auch Humor. Seine Produkte hatten manchmal Namen, die fast wie die Namen von bekannten Marken klangen. Der koffeinfreie Kaffee von einer anderen Firma hieß „Kaffee Hag“. Bei Migros hieß er „Kaffee Zaun“. Das ist lustig, denn ein Hag ist in der Schweiz ein Zaun. Die [Konkurrenten|Konkurrent] lachten nicht.
+> Duttweiler also had a sense of humour. His products sometimes had names that sounded almost like the names of well-known brands. Another company’s decaffeinated coffee was called “Kaffee Hag”. At Migros it was called “Kaffee Zaun” (fence coffee). That is funny because in Switzerland a “Hag” is a fence. The competitors did not laugh.
+Eine Regel war ihm besonders wichtig: In seinen Läden gab es keinen Alkohol und keinen Tabak. Damit konnte man viel Geld verdienen, aber er wollte es nicht. Fast hundert Jahre später, im Jahr 2022, durften die Mitglieder [abstimmen]: Soll Migros jetzt Alkohol verkaufen? Die Antwort war in allen Regionen Nein.
+> One rule was especially important to him: in his shops there was no alcohol and no tobacco. You could earn a lot of money with them, but he did not want to. Almost a hundred years later, in 2022, the members were allowed to vote: should Migros sell alcohol now? The answer was no in all regions.
+1941 machte Duttweiler etwas, was die meisten [Unternehmer] nie machen würden. Er [verschenkte|verschenken] seine Firma. Aus Migros wurde eine [Genossenschaft]. Das bedeutet: Die Firma gehört nicht einem reichen Mann, sondern vielen Mitgliedern. Die Kunden konnten Mitglied werden. Bis heute gehört Migros sehr vielen Menschen in der Schweiz.
+> In 1941 Duttweiler did something that most entrepreneurs would never do. He gave his company away. Migros became a cooperative. That means the company does not belong to one rich man but to many members. The customers could become members. To this day Migros belongs to very many people in Switzerland.
+Er wollte auch, dass Menschen lernen und Kultur erleben können. Es gab billige Sprachkurse, später Konzerte und Bücher. Seit 1957 gibt Migros jedes Jahr einen kleinen Teil vom [Umsatz] für Kultur und Bildung aus. Umsatz ist das ganze Geld, das eine Firma mit dem Verkauf einnimmt. Gewinn ist nur der Teil, der am Ende bleibt.
+> He also wanted people to be able to learn and enjoy culture. There were cheap language courses, later concerts and books. Since 1957 Migros has spent a small part of its turnover on culture and education every year. Turnover is all the money that a company takes in from sales. Profit is only the part that remains at the end.
+Gottlieb Duttweiler starb 1962. Manche Leute liebten ihn, andere fanden ihn schrecklich. Er war laut, er stritt gern, und er machte Fehler. Aber er hatte eine einfache Frage, die auch heute noch gut ist: Muss das wirklich so teuer sein? Wenn du das nächste Mal ein orange M siehst, denk an die fünf Lastwagen.
+> Gottlieb Duttweiler died in 1962. Some people loved him, others found him terrible. He was loud, he liked to argue and he made mistakes. But he had a simple question that is still good today: does it really have to be so expensive? The next time you see an orange M, think of the five trucks.
+# Gottlieb Duttweiler gründete 1925 Migros mit fünf Lastwagen und sechs Produkten.
+# Seine Idee: wenig Gewinn pro Stück, aber eine große Menge verkaufen.
+# Andere Firmen lieferten ihm nichts, also machte er die Produkte selbst.
+# 1941 wurde Migros eine Genossenschaft und gehört seitdem ihren Mitgliedern.
+* der Handel|trade, commerce|obchod (obchodování)|e
+* die Ware, -n|goods, merchandise|zboží|e
+* fallen|to fall|klesat, padat
+* klappen|to work out|vyjít, podařit se
+* der Verlust, -e|loss|ztráta|e
+* der Händler, -|dealer, trader|obchodník|e
+* der Gewinn, -e|profit|zisk|e
+* berechnen|to calculate|spočítat
+* die Menge, -n|quantity, amount|množství|e
+* liefern|to deliver, to supply|dodávat|e
+* der Boykott, -s|boycott|bojkot|e
+* antworten|to answer|odpovědět
+* herstellen|to produce, to manufacture|vyrábět|e
+* schwach|weak|slabý
+* der Konkurrent, -en|competitor|konkurent|e
+* abstimmen|to vote|hlasovat
+* der Unternehmer, -|entrepreneur|podnikatel|e
+* verschenken|to give away|darovat
+* die Genossenschaft, -en|cooperative|družstvo|e
+* der Umsatz, Umsätze|turnover, sales|obrat, tržby|e`,
+`=== gedaechtnis|B1|Der Mann, der das Vergessen zählte|The man who counted forgetting|Jak funguje paměť a proč kartičky pomáhají
+Du lernst am Abend zwanzig neue Wörter. Du kannst sie alle, und du bist zufrieden. Am nächsten Morgen willst du sie noch einmal sagen, aber viele sind weg. Bist du dumm? Nein. Dein [Gehirn] arbeitet ganz normal. Das weiß man, weil ein Mann in Deutschland vor mehr als 140 Jahren sehr viel Geduld hatte.
+> In the evening you learn twenty new words. You know them all and you are satisfied. The next morning you want to say them once more, but many are gone. Are you stupid? No. Your brain is working quite normally. We know this because a man in Germany had a great deal of patience more than 140 years ago.
+Der Mann hieß Hermann Ebbinghaus. Er wollte wissen, wie schnell Menschen [vergessen]. Vor ihm hatten viele Philosophen über das [Gedächtnis] geschrieben, aber fast niemand hatte es [gemessen|messen]. Ebbinghaus wollte echte Zahlen. Er hatte aber kein großes Labor und kein Team. Also nahm er die einzige Person, die immer Zeit hatte: sich selbst.
+> The man was called Hermann Ebbinghaus. He wanted to know how fast people forget. Before him many philosophers had written about memory, but almost nobody had measured it. Ebbinghaus wanted real numbers. But he had no big laboratory and no team. So he took the only person who always had time: himself.
+Zuerst brauchte er etwas zum Lernen. Normale Wörter waren nicht gut. Bei „Hund“ oder „Haus“ denkt man sofort an ein Bild, und dann lernt man schneller. Deshalb machte er kurze [Silben|Silbe] ohne [Bedeutung], zum Beispiel WID oder ZOF. Er schrieb ungefähr 2300 davon auf kleine Karten. Das war sehr langweilig, aber genau das wollte er.
+> First he needed something to learn. Normal words were no good. With “dog” or “house” you immediately think of a picture, and then you learn faster. So he made short syllables without meaning, for example WID or ZOF. He wrote about 2,300 of them on small cards. That was very boring, but that was exactly what he wanted.
+Dann begann das [Experiment]. Er las eine Reihe von Silben laut vor, immer im gleichen Tempo. Er [wiederholte|wiederholen] sie, bis er sie ohne Fehler sagen konnte. Danach wartete er: zwanzig Minuten, eine Stunde, einen Tag, eine Woche oder einen Monat. Zum Schluss lernte er die gleiche Reihe noch einmal und sah auf die Uhr.
+> Then the experiment began. He read a series of syllables aloud, always at the same speed. He repeated them until he could say them without a mistake. After that he waited: twenty minutes, an hour, a day, a week or a month. Finally he learned the same series again and looked at the clock.
+Seine Frage war klug. Er fragte nicht: „Was weiß ich noch?“ Er fragte: „Wie viel Zeit [spare|sparen] ich beim zweiten Mal?“ Wenn er am Anfang zehn Minuten brauchte und später nur noch fünf, dann hatte er die Hälfte gespart. Ein Teil war also noch im Kopf, auch wenn er es nicht [bemerkte|bemerken].
+> His question was clever. He did not ask, “What do I still know?” He asked, “How much time do I save the second time?” If he needed ten minutes at the beginning and only five later, then he had saved half. So a part was still in his head, even if he did not notice it.
+Das [Ergebnis] überrascht viele Menschen. Schon nach einer Stunde war mehr als die Hälfte weg. Nach einem Tag blieb nur ungefähr ein Drittel. Aber dann wurde das Vergessen langsamer. Nach einem Monat war noch ungefähr ein Fünftel da. Wenn man das zeichnet, fällt die Linie zuerst steil und wird dann fast flach. Sie heißt [Vergessenskurve].
+> The result surprises many people. After just one hour more than half was gone. After a day only about a third remained. But then the forgetting became slower. After a month about a fifth was still there. If you draw it, the line first falls steeply and then becomes almost flat. It is called the forgetting curve.
+1885 schrieb Ebbinghaus ein Buch: „Über das Gedächtnis“. Kann man einem Experiment mit nur einer Person glauben? Das ist eine gute Frage. Im Jahr 2015 machten zwei [Forscher] aus Amsterdam das Experiment noch einmal. Wieder lernte ein Mensch viele Stunden lang Silben. Das Ergebnis war fast gleich. Die alte Kurve stimmt also noch immer ziemlich gut.
+> In 1885 Ebbinghaus wrote a book: “On Memory”. Can you believe an experiment with only one person? That is a good question. In 2015 two researchers from Amsterdam did the experiment again. Once more one person learned syllables for many hours. The result was almost the same. So the old curve is still fairly accurate.
+Zum Glück gibt es auch gute [Nachrichten|Nachricht]. Jede Wiederholung macht die Kurve flacher. Wenn du ein Wort heute lernst und morgen wiederholst, bleibt es länger. Nach drei Tagen wiederholst du es noch einmal, dann nach einer Woche, dann nach einem Monat. Die [Pausen|Pause] werden immer länger, und das Wort bleibt trotzdem im Kopf.
+> Fortunately there is good news too. Every repetition makes the curve flatter. If you learn a word today and repeat it tomorrow, it stays longer. After three days you repeat it again, then after a week, then after a month. The breaks get longer and longer, and the word still stays in your head.
+Man kann das mit Geld vergleichen. Lernen ist wie eine [Investition]. Du gibst heute ein bisschen Zeit und bekommst später viel zurück. Wer in einer Nacht fünf Stunden lernt, hat am nächsten Tag vielleicht eine gute Note. Aber nach einem Monat ist fast alles weg. Wer jeden Tag zehn Minuten lernt, bezahlt nicht mehr Zeit und behält viel mehr.
+> You can compare this with money. Learning is like an investment. You give a little time today and get a lot back later. If you study for five hours in one night, you may get a good grade the next day. But after a month almost everything is gone. If you study ten minutes every day, you do not pay more time and you keep much more.
+Noch etwas ist wichtig: Du musst dich selbst fragen. Viele Leute lesen eine Liste fünfmal und denken, dass sie alles können. Aber Lesen ist leicht. Besser ist es, wenn du die Antwort versteckst und sie im Kopf suchst. Das ist [anstrengend], und manchmal findest du nichts. Aber genau dann lernt dein Gehirn am meisten.
+> One more thing is important: you have to ask yourself. Many people read a list five times and think that they know everything. But reading is easy. It is better if you hide the answer and search for it in your head. That is exhausting, and sometimes you find nothing. But that is exactly when your brain learns the most.
+Deshalb sind [Karteikarten|Karteikarte] so praktisch. Vorne steht das deutsche Wort, hinten steht die [Übersetzung]. Du siehst das Wort, du denkst nach, und erst dann drehst du die Karte um. Die leichten Karten kommen selten, die schweren kommen oft. So [verschwendest|verschwenden] du keine Zeit mit Wörtern, die du schon kannst.
+> That is why flashcards are so practical. On the front is the German word, on the back is the translation. You see the word, you think, and only then do you turn the card over. The easy cards come rarely, the hard ones come often. That way you waste no time on words that you already know.
+Probier es heute aus. Lies diesen Text, lerne zehn Wörter und mach das Buch zu. Wiederhole sie morgen beim Frühstück. Ein paar Wörter wirst du vergessen, und das ist kein Problem. Vergessen ist kein Fehler, es ist ein Teil vom Lernen. Hermann Ebbinghaus hat es gezählt, damit du es nicht zählen musst.
+> Try it today. Read this text, learn ten words and close the book. Repeat them tomorrow at breakfast. You will forget a few words, and that is no problem. Forgetting is not a mistake, it is a part of learning. Hermann Ebbinghaus counted it so that you do not have to count it.
+# Hermann Ebbinghaus lernte Silben ohne Bedeutung und maß, wie schnell er sie vergaß.
+# Am Anfang vergisst man sehr schnell, später wird es langsamer. Das zeigt die Vergessenskurve.
+# Wiederholen mit immer längeren Pausen hilft dem Gedächtnis.
+# Karteikarten sind gut, weil man die Antwort selbst im Kopf suchen muss.
+* das Gehirn, -e|brain|mozek
+* vergessen|to forget|zapomenout
+* das Gedächtnis|memory|paměť
+* messen|to measure|měřit
+* die Silbe, -n|syllable|slabika
+* die Bedeutung, -en|meaning|význam
+* das Experiment, -e|experiment|pokus
+* wiederholen|to repeat, to review|opakovat
+* sparen|to save (time, money)|ušetřit|e
+* bemerken|to notice|všimnout si
+* das Ergebnis, -se|result|výsledek
+* die Vergessenskurve, -n|forgetting curve|křivka zapomínání
+* der Forscher, -|researcher|výzkumník
+* die Nachricht, -en|news, message|zpráva
+* die Pause, -n|break|přestávka
+* die Investition, -en|investment|investice|e
+* anstrengend|exhausting, demanding|namáhavý
+* die Karteikarte, -n|flashcard|kartička
+* die Übersetzung, -en|translation|překlad
+* verschwenden|to waste|plýtvat|e`,
+`=== tulpen|B1|Eine Blume für ein Haus|A flower for a house|Tulipánová horečka, první slavná bublina
+Stell dir vor, du bist im Winter 1636 in den Niederlanden. Du sitzt in einem warmen Gasthaus in der Stadt Haarlem. Draußen ist es kalt, drinnen ist es laut. Männer trinken Bier und rufen Zahlen. Sie kaufen und verkaufen etwas sehr Wertvolles. Aber es ist kein Gold und kein Diamant. Es sind Tulpen.
+> Imagine you are in the Netherlands in the winter of 1636. You are sitting in a warm inn in the town of Haarlem. Outside it is cold, inside it is loud. Men are drinking beer and calling out numbers. They are buying and selling something very valuable. But it is not gold and not a diamond. It is tulips.
+Heute kostet ein Strauß Tulpen im Supermarkt wenig Geld. Damals war das anders. Die Tulpe war neu in Westeuropa. Sie kam aus Asien und war lange Zeit die Blume der Sultane in Istanbul. Kurz vor 1600 pflanzte der Botaniker Carolus Clusius Tulpen im Garten der Universität Leiden. Die Leute waren [begeistert]. So starke Farben kannten sie nicht.
+> Today a bunch of tulips in the supermarket costs little money. Back then it was different. The tulip was new in Western Europe. It came from Asia and for a long time was the flower of the sultans in Istanbul. Shortly before 1600 the botanist Carolus Clusius planted tulips in the garden of Leiden University. People were thrilled. They did not know such strong colours.
+Die Niederlande waren im 17. Jahrhundert ein [reiches|reich] Land. Schiffe brachten Waren aus der ganzen Welt nach Amsterdam. Viele Kaufleute hatten Geld und wollten es zeigen. Eine [seltene|selten] Tulpe im Garten sagte: „Seht her, ich habe [Erfolg] und einen guten Geschmack.“ Sie war so etwas wie heute eine teure Uhr.
+> In the 17th century the Netherlands was a rich country. Ships brought goods from all over the world to Amsterdam. Many merchants had money and wanted to show it. A rare tulip in the garden said, “Look, I am successful and have good taste.” It was something like an expensive watch today.
+Am schönsten fand man Tulpen mit zwei Farben, zum Beispiel weiß mit roten Flammen. Niemand konnte erklären, warum manche Tulpen plötzlich so aussahen. Heute weiß man es: Die Blumen waren krank. Ein Virus machte die schönen Muster. Kranke Pflanzen [wachsen] schlecht, und deshalb gab es nur wenige davon. Die [Nachfrage] war groß, aber das [Angebot] war klein.
+> People thought tulips with two colours were the most beautiful, for example white with red flames. Nobody could explain why some tulips suddenly looked like that. Today we know: the flowers were sick. A virus made the beautiful patterns. Sick plants grow badly, and so there were only a few of them. Demand was big, but supply was small.
+Du weißt, was dann passiert: Der Preis [steigt|steigen]. Die berühmteste Tulpe hieß „Semper Augustus“. Man erzählt, dass eine einzige [Zwiebel] so viel kostete wie ein schönes Haus in Amsterdam. Ob wirklich jemand so viel bezahlt hat, ist nicht sicher. Aber die Geschichte zeigt, wie verrückt der Markt den Menschen vorkam.
+> You know what happens then: the price rises. The most famous tulip was called “Semper Augustus”. People say that a single bulb cost as much as a beautiful house in Amsterdam. It is not certain whether anyone really paid that much. But the story shows how crazy the market seemed to people.
+Es gab noch ein Problem. Tulpen blühen im Frühling, und im Winter liegen die Zwiebeln in der Erde. Die Leute wollten aber auch im Winter handeln. Also verkauften sie keine Blumen, sondern Papier. Auf dem Papier stand ein [Versprechen]: „Im Sommer bekommst du die Zwiebel, und dann bezahlst du.“ Man konnte also etwas kaufen, was man nie gesehen hatte.
+> There was one more problem. Tulips bloom in spring, and in winter the bulbs are in the ground. But people wanted to trade in winter too. So they did not sell flowers but paper. On the paper was a promise: “In summer you will get the bulb, and then you will pay.” So you could buy something that you had never seen.
+Viele [Käufer] wollten gar keine Tulpen. Sie wollten nur das Papier später teurer verkaufen. Das nennt man [Spekulation]. Nehmen wir an, du kaufst für 100 Gulden und verkaufst nach einer Woche für 150. Das ist ein Gewinn von 50 Prozent! Dein [Nachbar] sieht das und will auch kaufen. So steigt der Preis noch mehr, und immer mehr Leute kommen.
+> Many buyers did not want any tulips at all. They only wanted to sell the paper later at a higher price. This is called speculation. Let us assume you buy for 100 guilders and sell for 150 after a week. That is a profit of 50 percent! Your neighbour sees this and wants to buy too. So the price rises even more, and more and more people come.
+Das funktioniert, solange jeder an den nächsten Käufer glaubt. Im Februar 1637 kam in Haarlem ein schlechter Tag. Ein Händler wollte Zwiebeln verkaufen, und niemand hob die Hand. Er machte den Preis niedriger. Wieder hob niemand die Hand. Plötzlich hatten alle den gleichen Gedanken: Was ist, wenn niemand mehr kauft?
+> This works as long as everyone believes in the next buyer. In February 1637 a bad day came in Haarlem. A trader wanted to sell bulbs, and nobody raised a hand. He lowered the price. Again nobody raised a hand. Suddenly everyone had the same thought: what if nobody buys any more?
+Die Nachricht lief schnell von Stadt zu Stadt. In wenigen Tagen wollte jeder verkaufen und niemand kaufen. Die Preise [sanken|sinken] sehr tief. Heute sagen wir: Die [Blase] ist geplatzt. Eine Blase sieht schön aus und wird immer größer. Aber innen ist nur Luft.
+> The news ran quickly from town to town. Within a few days everyone wanted to sell and nobody wanted to buy. Prices sank very low. Today we say: the bubble has burst. A bubble looks beautiful and gets bigger and bigger. But inside there is only air.
+Oft liest man, dass danach das ganze Land arm war und viele Menschen alles verloren hatten. Diese Version kommt vor allem aus einem Buch von 1841. Die Historikerin Anne Goldgar hat in alten [Dokumenten|Dokument] gesucht. Sie fand keine Person, die wegen der Tulpen wirklich [pleite] war. Es hatten auch nicht so viele Leute mitgemacht, wie man dachte.
+> You often read that afterwards the whole country was poor and many people had lost everything. This version comes mainly from a book from 1841. The historian Anne Goldgar searched in old documents. She found no person who was really bankrupt because of the tulips. Also, not as many people had taken part as was thought.
+Der wirkliche [Schaden] war ein anderer. Viele Käufer sagten einfach: „Ich bezahle nicht.“ Die Gerichte wollten nicht helfen. Männer, die sich seit Jahren kannten, glaubten einander nicht mehr. In einer Stadt, die vom Handel lebt, ist das schlimm. Geld kann man wieder verdienen. Mit dem Vertrauen dauert es länger.
+> The real damage was different. Many buyers simply said, “I am not paying.” The courts did not want to help. Men who had known each other for years no longer believed each other. In a town that lives from trade, that is bad. You can earn money again. With trust it takes longer.
+Seit dieser Zeit gab es viele andere Blasen, mit Häusern, mit Internetfirmen und mit vielen anderen Dingen. Die Produkte ändern sich, aber die Menschen bleiben gleich. Wenn dir jemand sagt: „Kauf schnell, der Preis steigt immer!“, dann denk an das Gasthaus in Haarlem. Frag dich: Will ich die Tulpe wirklich haben, oder hoffe ich nur auf den nächsten Käufer?
+> Since that time there have been many other bubbles, with houses, with internet companies and with many other things. The products change, but people stay the same. If somebody tells you, “Buy quickly, the price always rises!”, then think of the inn in Haarlem. Ask yourself: do I really want to have the tulip, or am I only hoping for the next buyer?
+# Im 17. Jahrhundert waren seltene Tulpen in den Niederlanden sehr teuer.
+# Viele Leute kauften nur, weil sie später teurer verkaufen wollten.
+# Im Februar 1637 fand man keine Käufer mehr, und die Preise fielen schnell.
+# Das Land wurde nicht arm, aber viele Menschen verloren das Vertrauen.
+* begeistert|thrilled, enthusiastic|nadšený
+* reich|rich|bohatý|e
+* selten|rare|vzácný
+* der Erfolg, -e|success|úspěch
+* wachsen|to grow|růst
+* die Nachfrage|demand|poptávka|e
+* das Angebot, -e|supply, offer|nabídka|e
+* steigen|to rise|stoupat|e
+* die Zwiebel, -n|bulb, onion|cibule, cibulka
+* das Versprechen, -|promise|slib
+* der Käufer, -|buyer|kupující|e
+* die Spekulation, -en|speculation|spekulace|e
+* der Nachbar, -n|neighbour|soused
+* sinken|to sink, to fall|klesat|e
+* die Blase, -n|bubble|bublina|e
+* das Dokument, -e|document|dokument
+* pleite|broke, bankrupt|na mizině, zkrachovalý|e
+* der Schaden, Schäden|damage, harm|škoda|e`);
+/* rozbor textů: DE = příběhy, DW = slovíčka podle základu (bez členu a množného čísla) */
+const deCore=h=>h.replace(/^(der|die|das) /,'').split(',')[0],DE=[],DW={};
+for(const src of DE_SRC){const L=src.split('\n'),[id,lv,t,te,about]=L[0].slice(4).split('|'),s={id,lv,t,te,about,p:[],sum:[],w:[]};
+  for(const l of L.slice(1)){if(l[0]==='>')s.p.at(-1)[1]=l.slice(2);else if(l[0]==='#')s.sum.push(l.slice(2));
+    else if(l[0]==='*'){const[h,en,cs,e]=l.slice(2).split('|'),k=deCore(h);s.w.push(k);const o=DW[k];if(o){o.e=o.e||!!e}else DW[k]={k,h,en,cs,e:!!e,s:id}}else s.p.push([l,''])}
+  DE.push(s)}
+const deMark=(t,f)=>t.replace(/\[([^\]|]+)(?:\|([^\]]+))?\]/g,(_,a,b)=>f(a,b||a));
+/* věta z příběhu jako příklad na kartičku */
+const deEx=k=>{const s=DE.find(s=>s.id===DW[k].s);for(const[d]of s.p)for(const x of d.split(/(?<=[.!?]“?)\s+/))if(new RegExp(`\\[(?:[^\\]|]+\\|)?${k}\\]`).test(x)){const o=(x.match(/„/g)||[]).length===(x.match(/“/g)||[]).length?x:x.replace(/[„“]/g,'');return deMark(o,(a,b)=>b===k?`<b>${a}</b>`:a)}return''};
+
 /* Aplikace: stav, obrazovky, hra, statistika */
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],app=$('#app'),KEY='hlavou1',esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const day=(t=Date.now())=>{const d=new Date(t);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const dn=(n,a,b,c)=>n===1?a:n>1&&n<5?b:c,clock=s=>{s=Math.max(0,Math.ceil(s));return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`},sec=ms=>N(rd(ms/1000,1))+' s';
-let S={v:1,ses:[],lv:{},tr:{},miss:[],set:{auto:true,ex:false,lang:'cs',snd:false,date:'',dv:2}};
-const fix=x=>({...S,...x,ses:Array.isArray(x.ses)?x.ses.filter(s=>s&&s.by&&s.t):[],lv:x.lv||{},tr:x.tr||{},miss:Array.isArray(x.miss)?x.miss.filter(m=>CAT[m.c]):[],set:{...S.set,...x.set,...(x.set?.dv===2?{}:{date:'',dv:2})}});
+const DE0=()=>({w:{},r:{},d:{},en:true,dir:'de'});
+let S={v:1,ses:[],lv:{},tr:{},miss:[],de:DE0(),set:{auto:true,ex:false,lang:'cs',snd:false,date:'',dv:2}};
+const fix=x=>({...S,...x,ses:Array.isArray(x.ses)?x.ses.filter(s=>s&&s.by&&s.t):[],lv:x.lv||{},tr:x.tr||{},de:{...DE0(),...x.de},miss:Array.isArray(x.miss)?x.miss.filter(m=>CAT[m.c]):[],set:{...S.set,...x.set,...(x.set?.dv===2?{}:{date:'',dv:2})}});
 try{const x=JSON.parse(localStorage.getItem(KEY));if(x)S=fix(x)}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}push()};
 /* soukromá záloha v Claude, jen když appka běží tam */
 let col=null,db=null,uid=null,synced=false,busy=false,again=false;
-const merge=x=>{const ids=new Set(S.ses.map(s=>s.i));for(const s of x.ses||[])if(s&&s.by&&s.i&&!ids.has(s.i))S.ses.push(s);S.ses.sort((a,b)=>a.t-b.t);for(const c in x.lv||{})if(CAT[c]&&(!S.lv[c]||x.lv[c].t>S.lv[c].t))S.lv[c]=x.lv[c];S.tr={...x.tr,...S.tr};const k=new Set(S.miss.map(m=>m.c+m.l+m.s));if(!S.miss.length)for(const m of x.miss||[])if(CAT[m.c]&&!k.has(m.c+m.l+m.s))S.miss.push(m)};
-async function push(){if(!synced)return;if(busy){again=true;return}busy=true;try{const d=day();await db.doc(`data/users/${uid}/d-${d}`).set({ses:S.ses.filter(s=>day(s.t)===d)});await db.doc(`data/users/${uid}/meta`).set({lv:S.lv,tr:S.tr,miss:S.miss.slice(-100)})}catch{}busy=false;if(again){again=false;push()}}
+const merge=x=>{const ids=new Set(S.ses.map(s=>s.i));for(const s of x.ses||[])if(s&&s.by&&s.i&&!ids.has(s.i))S.ses.push(s);S.ses.sort((a,b)=>a.t-b.t);for(const c in x.lv||{})if(CAT[c]&&(!S.lv[c]||x.lv[c].t>S.lv[c].t))S.lv[c]=x.lv[c];S.tr={...x.tr,...S.tr};const y=x.de;if(y){for(const k in y.w||{})if(!S.de.w[k]||y.w[k][2]>S.de.w[k][2])S.de.w[k]=y.w[k];S.de.r={...y.r,...S.de.r};for(const d in y.d||{})S.de.d[d]=Math.max(S.de.d[d]||0,y.d[d])}const k=new Set(S.miss.map(m=>m.c+m.l+m.s));if(!S.miss.length)for(const m of x.miss||[])if(CAT[m.c]&&!k.has(m.c+m.l+m.s))S.miss.push(m)};
+async function push(){if(!synced)return;if(busy){again=true;return}busy=true;try{const d=day();await db.doc(`data/users/${uid}/d-${d}`).set({ses:S.ses.filter(s=>day(s.t)===d)});await db.doc(`data/users/${uid}/meta`).set({lv:S.lv,tr:S.tr,miss:S.miss.slice(-100),de:S.de})}catch{}busy=false;if(again){again=false;push()}}
 (async()=>{try{const c=window.claude;if(!c?.use)return;const u=await c.use('user');db=await c.use('db');if(!u||!db)return;uid=await u.id();if(!uid)return;const q=await db.collection('data/users/'+uid).get();if(q.metadata?.fromCache)return;const have=new Set;q.docs.forEach(d=>{const v=d.data();merge(v);(v.ses||[]).forEach(s=>have.add(s.i))});synced=true;
-  const old={};S.ses.filter(s=>!have.has(s.i)).forEach(s=>old[day(s.t)]=1);for(const d in old)await db.doc(`data/users/${uid}/d-${d}`).set({ses:S.ses.filter(s=>day(s.t)===d)});save();if(!run)route()}catch{}})();
+  const old={};S.ses.filter(s=>!have.has(s.i)).forEach(s=>old[day(s.t)]=1);for(const d in old)await db.doc(`data/users/${uid}/d-${d}`).set({ses:S.ses.filter(s=>day(s.t)===d)});save();if(!run&&!de)route()}catch{}})();
 
 const IC={odd:'●●○',glance:'⁘',change:'▲●',count:'A×?',same:'A=B',react:'●',add:'+',sub:'−',mul:'×',div:':',pow:'x²',root:'√',pct:'%',frac:'½',eq:'x=',ops:'( )',est:'≈',series:'1 3 5',syll:'A⊂B',order:'1. 2.',truth:'?!',digits:'739',words:'abc',pairs:'A 7',chain:'+3×',nback:'n−2',cmp:'< >',stroop:'Aa',quant:'CHF'};
 const svgI={matrix:'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3z"/>',grid:'<path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18"/>',rot:'<path d="M20 12a8 8 0 1 1-3-6l3 2M20 3v5h-5"/>',graph:'<path d="M3 21h18M6 21v-7M11 21V6M16 21v-10M20 21V3"/>'};
 const ic=c=>svgI[c]?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${svgI[c]}</svg>`:`<span style="font-size:${IC[c].length>3?13:IC[c].length>2?15:22}px">${esc(IC[c])}</span>`;
 const by=g=>Object.values(CAT).filter(c=>c.g===g),lvOf=c=>S.lv[c]?Math.floor(S.lv[c].l):0;
 const stat=(c,ses=S.ses)=>{let n=0,ok=0,ms=0,lx=0;for(const s of ses){const b=s.by[c];if(b){n+=b[0];ok+=b[1];ms+=b[2];lx+=b[3]}}return{n,ok,ms,acc:n?ok/n:0,avg:n?ms/n:0,lv:n?lx/n:0}};
-const streak=()=>{const d=new Set(S.ses.map(s=>day(s.t)));let t=new Date,n=0;if(!d.has(day(+t)))t.setDate(t.getDate()-1);while(d.has(day(+t))){n++;t.setDate(t.getDate()-1)}return n};
+const streak=()=>{const d=new Set([...S.ses.map(s=>day(s.t)),...Object.keys(S.de.d)]);let t=new Date,n=0;if(!d.has(day(+t)))t.setDate(t.getDate()-1);while(d.has(day(+t))){n++;t.setDate(t.getDate()-1)}return n};
 const weak=()=>Object.keys(CAT).map(c=>({c,...stat(c,S.ses.slice(-60))})).filter(x=>x.n>=5).sort((a,b)=>(a.acc*.6+a.lv/25)-(b.acc*.6+b.lv/25));
 const catBtn=c=>`<button class="cat" data-go="c:${c.id}"><span class="ic">${ic(c.id)}</span><span><h3>${c.name}</h3><small>${c.desc}</small></span><span class="lvb">${lvOf(c.id)?`${lvOf(c.id)}<br><small>úroveň</small>`:''}</span></button>`;
 
@@ -546,7 +871,7 @@ const V={};
 V.dnes=()=>{const n=S.ses.filter(s=>day(s.t)===day()).reduce((a,s)=>a+s.n,0),st=streak(),d=new Date,k=(d.getFullYear()*372+d.getMonth()*31+d.getDate())%TR.length,t=TR[k],p=t.mk(RNG(k*97+d.getDate())),dl=S.set.date?Math.ceil((new Date(S.set.date+'T14:00')-Date.now())/864e5):null,w=weak()[0],q=p.show||p.graph||p.q.length>90||/<div/.test(p.q);
 return`<section class="hero"><div class="wrap st"><div class="row sp"><h1>Hlavou</h1><span>${st?`${st} ${dn(st,'den','dny','dní')} v řadě`:'První den začíná dnes'}</span></div><p>${n?`Dnes máš za sebou ${n} ${dn(n,'příklad','příklady','příkladů')}.`:'Denní trénink má 20 úloh: počítání, logika, paměť, postřeh i úlohy pro test HSG.'}</p><div class="row"><button class="btn" data-go="daily">Spustit denní trénink</button>${S.miss.length?`<button class="btn l" data-go="miss">Opravit chyby (${S.miss.length})</button>`:''}</div><div id="off" role="status" style="font-size:15px"></div></div></section>
 <section class="day sq"><div class="wrap"><div><div class="ex${q?' t':''}">${q?esc(t.e):p.q}</div></div><div class="note st"><div><small>Trik dne, ${CAT[t.c].name.toLowerCase()}</small><h2>${t.t}</h2></div><ol>${t.s.map(s=>`<li>${s}</li>`).join('')}</ol>${q?'':`<details id="dsol"><summary class="chip" style="display:inline-block">Ukázat řešení</summary><div class="fb" style="margin-top:10px">${p.ex.map(e=>`<div>${e}</div>`).join('')}</div></details>`}<button class="btn" data-go="t:${t.id}">Procvičit trik</button></div></div></section>
-<section class="wrap st"><h2>Rychlý start</h2><div class="modes">${[['q:time','Minuta naplno','Co nejvíc příkladů za 60 s'],['q:count','Sprint na 20','20 příkladů, měří se celkový čas'],['q:surv','Přežití','Tři životy, obtížnost roste'],['q:mem','Paměť','10 paměťových úloh'],['q:eye','Postřeh','15 rychlých úloh na všímavost']].map(m=>`<button class="mode" data-go="${m[0]}"><b>${m[1]}</b><small>${m[2]}</small></button>`).join('')}</div></section>
+<section class="wrap st"><h2>Rychlý start</h2><div class="modes">${[['q:time','Minuta naplno','Co nejvíc příkladů za 60 s'],['q:count','Sprint na 20','20 příkladů, měří se celkový čas'],['q:surv','Přežití','Tři životy, obtížnost roste'],['q:mem','Paměť','10 paměťových úloh'],['q:eye','Postřeh','15 rychlých úloh na všímavost'],['#nemcina','Němčina',deDue().length?`${deDue().length} ${dn(deDue().length,'slovíčko','slovíčka','slovíček')} k opakování`:'Příběhy a kartičky']].map(m=>`<button class="mode" data-go="${m[0]}"><b>${m[1]}</b><small>${m[2]}</small></button>`).join('')}</div></section>
 <section class="wrap two"><div class="st"><h2>${dl===null?'Příprava na test HSG':dl>0?`Do testu HSG ${dn(dl,'zbývá','zbývají','zbývá')} ${dl} ${dn(dl,'den','dny','dní')}`:'Termín testu HSG už proběhl'}</h2><p class="mut">${dl===null?'Termín si vybereš v části HSG, až bude vypsaný ten tvůj.':`Počítáno k ${S.set.date==='2027-02-16'?'16. únoru':'8. červnu'} 2027.`}</p><div><button class="btn l" data-go="#hsg">Příprava na test</button></div></div><div class="st"><h2>Kam zaměřit trénink</h2>${w?`<p>Nejslabší je teď <b>${CAT[w.c].name}</b>: ${Math.round(w.acc*100)} % správně na průměrné úrovni ${N(rd(w.lv,1))}.</p><div><button class="btn l" data-go="c:${w.c}">Trénovat</button></div>`:'<p class="mut">Po prvních pár úlohách tu uvidíš svou nejslabší kategorii.</p>'}</div></section>`};
 V.trenink=()=>`<section class="hero"><div class="wrap st"><h1>Trénink</h1><p>Vyber kategorii, nebo si namíchej celou skupinu.</p></div></section>${G.map(([g,n])=>`<section class="wrap st"><div class="row sp"><h2>${n}</h2><button class="chip" data-go="g:${g}">Vše dohromady</button></div><div class="cats">${by(g).map(catBtn).join('')}</div></section>`).join('')}`;
 let tf='';
@@ -569,9 +894,43 @@ function trend(){const g=pg?by(pg).map(c=>c.id):Object.keys(CAT),D={};for(const 
   const K=Object.keys(D).filter(k=>D[k][0]).sort().slice(-30);if(!K.length)return'<p class="mut">V této skupině zatím nejsou žádné úlohy.</p>';const f={acc:d=>d[1]/d[0]*100,avg:d=>d[2]/d[0]/1000,lv:d=>d[3]/d[0],n:d=>d[0]}[met],u={acc:' %',avg:' s',lv:'',n:''}[met],v=K.map(k=>f(D[k])),W=Math.min(980,Math.max(320,innerWidth-36)),H=220,mx=met==='acc'?100:met==='lv'?10:Math.max(...v)*1.15||1,X=i=>44+(W-64)*(K.length<2?.5:i/(K.length-1)),Y=y=>12+(H-42)*(1-y/mx),lb=k=>`${+k.slice(8)}. ${+k.slice(5,7)}.`;
   return`<svg id="tr" viewBox="0 0 ${W} ${H}" width="100%" class="ch" style="max-width:none" role="img" aria-label="Vývoj po dnech">${[0,.5,1].map(q=>`<path class="gl" d="M44 ${Y(mx*q)}H${W-14}"/><text x="38" y="${Y(mx*q)+4}" text-anchor="end">${N(rd(mx*q,mx<10?1:0))}</text>`).join('')}<path d="M${v.map((y,i)=>X(i)+' '+Y(y)).join('L')}" fill="none" stroke="var(--s1)" stroke-width="2"/>${v.map((y,i)=>`<circle cx="${X(i)}" cy="${Y(y)}" r="${K.length>18?3:4.5}" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/><rect class="hit" x="${X(i)-Math.max(6,(W-64)/K.length/2)}" y="0" width="${Math.max(12,(W-64)/K.length)}" height="${H}" fill="transparent" data-tip="${lb(K[i])} ${N(rd(y,1))}${u}, ${D[K[i]][0]} úloh"/>`).join('')}${K.map((k,i)=>i===0&&K.length>1||i===K.length-1?`<text x="${X(i)}" y="${H-8}" text-anchor="${K.length<2?'middle':i?'end':'start'}">${lb(k)}</text>`:'').join('')}<text class="v" x="${X(v.length-1)}" y="${Y(v.at(-1))-10}" text-anchor="${K.length<2?'middle':'end'}">${N(rd(v.at(-1),1))}${u}</text></svg><p id="tip" class="mut" role="status">Klepni na bod pro detail dne.</p>`}
 
+/* ---------- němčina: příběhy a kartičky ---------- */
+/* de = otevřený příběh nebo balíček; S.de.w[základ] = [krabička, další opakování, naposledy] */
+let de=null;const STEP=[0,1,3,7,14,30,60],DK=Object.keys(DW);
+const deDue=()=>DK.filter(k=>S.de.w[k]&&S.de.w[k][1]<=Date.now()),deNew=()=>DK.filter(k=>!S.de.w[k]),deHard=()=>DK.filter(k=>S.de.w[k]&&S.de.w[k][0]===0),known=l=>l.filter(k=>S.de.w[k]?.[0]>=2).length;
+const slov=n=>`${n} ${dn(n,'slovíčko','slovíčka','slovíček')}`,readT=id=>S.de.r[id]?'✓ Přečteno':'Označit jako přečtené';
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></svg>',spk=t=>'speechSynthesis'in window?`<button class="say" data-say="${esc(t)}" aria-label="Přehrát německy">${SPK}</button>`:'';
+/* čte hlas v telefonu, takže funguje i bez internetu */
+let said=null;const hush=()=>{said=null;try{speechSynthesis.cancel()}catch{}};
+function say(t){const same=said===t&&speechSynthesis.speaking;hush();if(same)return;const vs=speechSynthesis.getVoices(),v=vs.find(v=>/^de[-_]DE/i.test(v.lang))||vs.find(v=>/^de/i.test(v.lang));if(vs.length&&!v)return bar('<span>V tomhle zařízení chybí německý hlas.</span>');const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';u.rate=.85;if(v)u.voice=v;said=t;speechSynthesis.speak(u)}
+let bt=0;function bar(h){$('#wb')?.remove();clearTimeout(bt);app.insertAdjacentHTML('beforeend',`<div id="wb" role="status"><div>${h}</div></div>`);bt=setTimeout(()=>$('#wb')?.remove(),7000)}
+const word=k=>{const w=DW[k];bar(`<span><b lang="de">${w.h}</b><small>${w.en}<br>${w.cs}</small></span>${spk(w.h.split(',')[0])}`)};
+V.nemcina=()=>{const due=deDue().length,hard=deHard().length,eco=DK.filter(k=>DW[k].e);return`<section class="hero"><div class="wrap st"><h1>Němčina</h1><p>${DE.length} příběhů v jednoduché němčině s anglickým překladem. Naučeno ${known(DK)} z ${DK.length} slovíček.</p><div><button class="btn" data-go="k:day">${due?`Zopakovat ${slov(due)}`:'Procvičit slovíčka'}</button></div></div></section>
+<section class="wrap st"><h2>Příběhy</h2><div class="cats">${DE.map(s=>`<button class="cat" data-go="de:${s.id}"><span class="ic">${s.lv}</span><span><h3 lang="de">${s.t}</h3><small>${s.about}</small></span><span class="lvb"><small>${S.de.r[s.id]?'✓ přečteno<br>':''}${known(s.w)} z ${s.w.length} slov</small></span></button>`).join('')}</div></section>
+<section class="wrap st"><h2>Kartičky</h2><div class="chips">${[['de','Německy, hádám překlad'],['tr','Překlad, hádám německy']].map(x=>`<button class="chip" data-dir="${x[0]}" aria-pressed="${S.de.dir===x[0]}">${x[1]}</button>`).join('')}</div><div class="modes"><button class="mode" data-go="k:eco"><b>Ekonomická slovíčka</b><small>${known(eco)} z ${eco.length} naučeno</small></button><button class="mode" data-go="k:all"><b>Všechna slovíčka</b><small>${known(DK)} z ${DK.length} naučeno</small></button>${hard?`<button class="mode" data-go="k:hard"><b>Co mi nejde</b><small>${slov(hard)}</small></button>`:''}</div><small>Co umíš, se vrátí za 1, 3, 7, 14, 30 a 60 dní. Co neumíš, přijde znovu hned. Naučené je slovíčko, které sis vybavil ve dvou různých dnech.</small></section>`};
+function story(id){const s=DE.find(s=>s.id===id);if(!s)return route();de={story:id};const eco=s.w.filter(k=>DW[k].e).length,plain=t=>deMark(t,a=>a);
+  app.innerHTML=`<section class="hero"><div class="wrap rd st"><button class="back" data-go="back">‹ Zpět</button><h1 lang="de">${s.t}</h1><p lang="en">${s.te}</p><p>Úroveň ${s.lv}. Klepni na podtržené slovo a uvidíš překlad. Oranžová jsou ekonomická.</p></div></section>
+<section class="wrap rd"><div class="chips">${[[1,'Angličtina hned'],[0,'Až po klepnutí']].map(x=>`<button class="chip" data-den="${x[0]}" aria-pressed="${S.de.en===!!x[0]}">${x[1]}</button>`).join('')}</div>${s.p.map(([d,e])=>`<div class="par"><div class="de" lang="de">${deMark(d,(a,b)=>`<button class="w${DW[b].e?' e':''}" data-w="${b}">${a}</button>`)}</div>${spk(plain(d))}<details class="en"${S.de.en?' open':''}><summary>English</summary><div lang="en">${e}</div></details></div>`).join('')}</section>
+<section class="wrap rd st"><h2 lang="de">Kurz gesagt</h2><div class="note row" style="flex-wrap:nowrap;align-items:start"><ul class="tips de" lang="de" style="flex:1">${s.sum.map(x=>`<li>${x}</li>`).join('')}</ul>${spk(s.sum.join(' '))}</div></section>
+<section class="wrap rd st"><h2>Nejdůležitější slovíčka</h2><div>${s.w.map(k=>{const w=DW[k];return`<div class="vo"><div><b lang="de">${w.h}</b>${w.e?'<span class="tag">ekonomika</span>':''}<br><span lang="en">${w.en}</span><br><small>${w.cs}</small></div>${spk(w.h.split(',')[0])}</div>`}).join('')}</div><button class="btn wide" data-go="k:${s.id}">Procvičit ${slov(s.w.length)}</button><button class="btn l wide" data-go="k:${s.id}-eco">Jen ekonomická (${eco})</button><button class="btn l wide" data-go="read:${s.id}">${readT(s.id)}</button></section>`;scrollTo(0,0)}
+const mix=l=>l.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+function deckStart(x){const[id,e]=x.split('-'),s=DE.find(s=>s.id===id),now=Date.now();let l=s?s.w.filter(k=>!e||DW[k].e):x==='eco'?DK.filter(k=>DW[k].e):x==='hard'?deHard():DK;
+  /* nejdřív k opakování, pak nová podle příběhů, nakonec ta, která ještě mají čas */
+  const D=l.filter(k=>S.de.w[k]?.[1]<=now),Nw=l.filter(k=>!S.de.w[k]),R=l.filter(k=>S.de.w[k]?.[1]>now);l=x==='day'&&D.length?mix(D):s?mix([...D,...Nw,...R]):[...mix(D),...Nw,...mix(R)].slice(0,20);
+  if(!l.length)return go('#nemcina');hush();de={deck:x,q:l.slice(0,s?99:40),n:0,miss:new Set,ok:0,f:false};de.n=de.q.length;document.body.classList.add('play');cardDraw()}
+function cardDraw(){const r=de,k=r.q[0];if(!k)return cardEnd();const w=DW[k],g=`<div class="f" lang="de">${w.h}</div>`,t=`<div class="g" lang="en">${w.en}</div><div class="mut">${w.cs}</div>`,back=r.f,first=S.de.dir==='tr'?t:g;
+  app.innerHTML=`<section class="game sq"><div><div class="bar"><div class="wrap row"><button data-go="kc:end">Konec</button><div class="c">${r.ok} / ${r.n}<small>umím</small></div><span style="width:70px"></span></div></div><div class="tl"><i style="width:${r.ok/r.n*100}%"></i></div></div><div class="stage"><div class="fc">${back?g+t+`<div class="x" lang="de">${deEx(k)}</div>`:first}${back||S.de.dir!=='tr'?spk(w.h.split(',')[0]):''}</div></div><div class="foot"><div class="wrap">${back?'<div class="yn"><button class="btn l" data-go="kc:no">Neumím</button><button class="btn" data-go="kc:yes">Umím</button></div>':'<button class="btn wide" data-go="kc:flip">Otočit</button>'}</div></div></section>`;scrollTo(0,0)}
+function cardDo(x){const r=de;if(!r?.q)return;if(x==='end')return r.ok||r.miss.size?cardEnd():route();if(x==='flip'){r.f=true;return cardDraw()}if(!r.f)return;hush();
+  const k=r.q.shift(),o=S.de.w[k],now=Date.now(),t=new Date;t.setHours(0,0,0,0);let b=0;
+  if(x==='yes'){r.ok++;b=r.miss.has(k)?1:!o?1:o[1]<=now?Math.min(6,o[0]+1):o[0];if(o&&o[1]>now&&!r.miss.has(k))S.de.w[k]=[b,o[1],now];else{t.setDate(t.getDate()+STEP[b]);S.de.w[k]=[b,+t,now]}}
+  else{r.miss.add(k);S.de.w[k]=[0,now,now];r.q.splice(Math.min(4,r.q.length),0,k)}
+  S.de.d[day()]=(S.de.d[day()]||0)+1;save();r.f=false;cardDraw()}
+function cardEnd(){const r=de,m=[...r.miss],s=DE.find(s=>s.id===r.deck.split('-')[0]);de={done:1};document.body.classList.remove('play');
+  app.innerHTML=`<section class="hero"><div class="wrap st"><h1>${r.ok} ${dn(r.ok,'kartička hotová','kartičky hotové','kartiček hotových')}</h1><p>${m.length?`Napoprvé ti ${dn(m.length,'nešlo','nešla','nešlo')} ${slov(m.length)}. Brzy se vrátí.`:'Všechno napoprvé. Slovíčka se ti vrátí, až bude čas je zopakovat.'}</p><div class="row"><button class="btn" data-go="k:${r.deck}">Znovu</button>${s?`<button class="btn l" data-go="de:${s.id}">Zpět k příběhu</button>`:''}<button class="btn l" data-go="#nemcina">Hotovo</button></div></div></section>${m.length?`<section class="wrap st"><h2>Ještě si je projdi</h2><div>${m.map(k=>`<div class="vo"><div><b lang="de">${DW[k].h}</b><br><span lang="en">${DW[k].en}</span><br><small>${DW[k].cs}</small></div>${spk(DW[k].h.split(',')[0])}</div>`).join('')}</div></section>`:''}`;scrollTo(0,0)}
+
 /* nastavení tréninku */
 let cfg=null;const UN=[['free','Bez limitu','Vysvětlení po chybě, konec kdy chceš'],['time','Na čas','Co nejvíc příkladů'],['count','Daný počet','Měří se celkový čas'],['surv','Přežití','Tři životy, obtížnost roste']];
-function setup(cats,name){cfg={cats,name,mode:cfg?.mode||'free',lv:'auto',time:cfg?.time||60,count:cfg?.count||20};drawSetup()}
+function setup(cats,name){de=null;cfg={cats,name,mode:cfg?.mode||'free',lv:'auto',time:cfg?.time||60,count:cfg?.count||20};drawSetup()}
 function drawSetup(){const c=cfg,one=c.cats.length===1&&CAT[c.cats[0]],s=one&&stat(one.id),tr=one?TR.filter(t=>t.c===one.id):[];app.innerHTML=`<section class="hero"><div class="wrap st"><button class="back" data-go="back">‹ Zpět</button><h1>${c.name}</h1><p>${one?one.desc+'.':c.cats.map(x=>CAT[x].name).join(', ')}${s&&s.n?` Zatím ${s.n} úloh, ${Math.round(s.acc*100)} % správně.`:''}</p></div></section><section class="wrap st"><h2>Obtížnost</h2><div class="lvs"><button class="chip auto" data-lv="auto" aria-pressed="${c.lv==='auto'}">Podle mě${one?` (teď úroveň ${lvOf(one.id)||2})`:''}</button>${[1,2,3,4,5,6,7,8,9,10].map(l=>`<button class="chip" data-lv="${l}" aria-pressed="${c.lv===l}">${l}</button>`).join('')}</div><small>1 je rozcvička, 10 je skoro nemožné z hlavy.</small></section><section class="wrap st"><h2>Režim</h2><div class="modes">${UN.map(m=>`<button class="mode" data-mode="${m[0]}" aria-pressed="${c.mode===m[0]}"><b>${m[1]}</b><small>${m[2]}</small></button>`).join('')}</div>${c.mode==='time'?`<div class="chips">${[60,120,300,600].map(t=>`<button class="chip" data-time="${t}" aria-pressed="${c.time===t}">${t/60} min</button>`).join('')}</div>`:c.mode==='count'?`<div class="chips">${[10,20,50,100].map(t=>`<button class="chip" data-count="${t}" aria-pressed="${c.count===t}">${t} úloh</button>`).join('')}</div>`:''}${c.cats.some(x=>CAT[x].g==='hsg')?`<div class="chips">${seg('lang',[['cs','Úlohy česky'],['en','In English']],S.set.lang)}</div>`:''}<button class="btn wide" data-go="start">Začít</button></section>${tr.length?`<section class="wrap st"><h2>Triky k tématu</h2><div class="chips">${tr.map(t=>`<button class="chip" data-go="t:${t.id}">${t.t}</button>`).join('')}</div></section>`:''}`}
 
 /* ---------- hra ---------- */
@@ -632,8 +991,9 @@ function calc(k){const r=run;r.ca??=null;r.cd??='0';const v=()=>parseFloat(r.cd)
 /* ---------- ovládání ---------- */
 const dailyQ=()=>{const w=weak().slice(0,4).map(x=>x.c),R=RNG(rs()),p=(g,n)=>{const ids=by(g).map(c=>c.id),f=ids.filter(c=>w.includes(c));return Array.from({length:n},(_,i)=>i<f.length&&i<2?f[i]:R.pick(ids))};return[...p('calc',8),...p('fast',2),...p('eye',2),...p('mem',3),...p('logic',3),...p('hsg',2)].map(c=>({c,l:lvOf(c)||2,s:rs()}))};
 const all=g=>by(g).map(c=>c.id);
-function go(a){const[k,x,y]=a.split(':');
+function go(a,b0){const[k,x,y]=a.split(':');
   if(a[0]==='#'){if(location.hash===a)route();else location.hash=a.slice(1);return}
+  if(k==='de')return story(x);if(k==='k')return deckStart(x);if(k==='kc')return cardDo(x);if(k==='read'){if(S.de.r[x])delete S.de.r[x];else{S.de.r[x]=Date.now();S.de.d[day()]=S.de.d[day()]||0}save();b0.textContent=readT(x);return}
   if(a==='back')return route();if(k==='c')return setup([x],CAT[x].name),scrollTo(0,0);if(k==='g')return setup(all(x),G.find(g=>g[0]===x)[1]),scrollTo(0,0);
   if(k==='t'){const t=TR[+x];return start({mode:'trick',trick:t.id,tc:t.c,queue:Array.from({length:10},()=>({mk:()=>{const p=t.mk(RNG(rs()));p.cat=t.c;return p}}))})}
   if(k==='s')return start({mode:'sim',count:+x,time:y*60});
@@ -647,7 +1007,7 @@ function go(a){const[k,x,y]=a.split(':');
   const r=run;if(!r)return;if(a==='end')return finish();if(a==='next')return next();if(a==='hint'){if(!r.done&&!r.show){r.hint=true;paint()}return}if(a==='give'){if(!r.done)answer(false,undefined);return}
   if(a==='calc'){r.calc=!r.calc;return r.mode==='sim'?simDraw():r.done||paint()}if(a==='flag'){r.qs[r.at].f=!r.qs[r.at].f;return simDraw()}if(a==='simend'){if(r.sure)return simEnd();r.sure=true;simDraw();later(()=>{r.sure=false;simDraw()},4000)}}
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-tip]');if(!b||b.disabled)return;const d=b.dataset;
-  if(d.go)go(d.go);else if(d.tab)go('#'+d.tab);else if(d.n)type(d.n);else if(d.k)calc(d.k);
+  if(d.say)say(d.say,b);else if(d.w)word(d.w);else if(d.den){S.de.en=d.den==='1';save();$$('details.en').forEach(x=>x.open=S.de.en);$$('[data-den]').forEach(x=>x.setAttribute('aria-pressed',x===b))}else if(d.dir){S.de.dir=d.dir;save();$$('[data-dir]').forEach(x=>x.setAttribute('aria-pressed',x===b))}else if(d.go)go(d.go,b);else if(d.tab)go('#'+d.tab);else if(d.n)type(d.n);else if(d.k)calc(d.k);
   else if(d.o){if(run?.mode==='sim'){const q=run.qs[run.at];q.g=q.g===+d.o?null:+d.o;simDraw()}else if(run&&!run.done)answer(+d.o===run.p.a,+d.o)}
   else if(d.at){if(run?.qs[+d.at]){simT();run.at=+d.at;run.sure=false;simDraw();scrollTo(0,0)}}
   else if(d.cell&&run&&!run.done){const r=run,i=+d.cell;r.sel=r.sel.includes(i)?r.sel.filter(x=>x!==i):[...r.sel,i];b.classList.toggle('on');if(r.sel.length===r.p.a.length)answer(r.sel.every(x=>r.p.a.includes(x)),r.sel)}
@@ -655,10 +1015,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-tip
   else if('tf'in d){tf=d.tf;route(1)}else if(d.met){met=d.met;route(1)}else if('pg'in d){pg=d.pg;route(1)}else if(d.tog){S.set[d.tog]=!S.set[d.tog];b.setAttribute('aria-checked',S.set[d.tog]);save()}
   else if(d.set){S.set[d.set]=d.v;save();cfg&&!V[view]?0:0;if($('[data-lv]'))drawSetup();else route(1)}else if(d.tip)$('#tip').textContent=d.tip});
 document.addEventListener('pointerover',e=>{const t=e.target.dataset?.tip;if(t)$('#tip').textContent=t});
-document.addEventListener('keydown',e=>{if(!run||e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key,p=run.p;if(run.mode==='sim'){const q=run.qs[run.at];if(/^[1-6]$/.test(k)&&+k<=q.p.opts.length){q.g=+k-1;simDraw()}return}
+document.addEventListener('keydown',e=>{if(de?.q&&!e.target.closest('button')){if(!de.f&&(e.key===' '||e.key==='Enter')){e.preventDefault();cardDo('flip')}else if(de.f&&/^[12]$/.test(e.key))cardDo(e.key==='2'?'yes':'no');return}if(!run||e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key,p=run.p;if(run.mode==='sim'){const q=run.qs[run.at];if(/^[1-6]$/.test(k)&&+k<=q.p.opts.length){q.g=+k-1;simDraw()}return}
   if(run.done){if(k==='Enter'&&$('#nx')&&document.activeElement?.id!=='nx'){e.preventDefault();next()}return}if(run.show)return;
   if(p.kind==='num'){if(/^\d$/.test(k))type(k);else if(k==='Backspace'){e.preventDefault();type('⌫')}else if(k==='Enter'){e.preventDefault();type('OK')}else if(k==='-')type('±');else if(k===','||k==='.')type(',')}else if(p.kind==='mc'&&/^[1-6]$/.test(k)&&+k<=p.opts.length)answer(+k-1===p.a,+k-1)});
-let view='dnes';function route(keep){if(run){clr();clearInterval(tick);run=null;document.body.classList.remove('play')}const h=location.hash.slice(1);view=V[h]?h:'dnes';app.innerHTML=V[view]();$$('nav button').forEach(b=>b.dataset.tab===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(!keep)scrollTo(0,0)}
+let view='dnes';function route(keep){hush();if(de){de=null;document.body.classList.remove('play')}if(run){clr();clearInterval(tick);run=null;document.body.classList.remove('play')}const h=location.hash.slice(1);view=V[h]?h:'dnes';app.innerHTML=V[view]();$$('nav button').forEach(b=>b.dataset.tab===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(!keep)scrollTo(0,0)}
 addEventListener('hashchange',()=>route());route();
 }
 
