@@ -457,7 +457,7 @@ const catBtn=c=>`<button class="cat" data-go="c:${c.id}"><span class="ic">${ic(c
 /* ---------- obrazovky ---------- */
 const V={};
 V.dnes=()=>{const n=S.ses.filter(s=>day(s.t)===day()).reduce((a,s)=>a+s.n,0),st=streak(),d=new Date,k=(d.getFullYear()*372+d.getMonth()*31+d.getDate())%TR.length,t=TR[k],p=t.mk(RNG(k*97+d.getDate())),dl=S.set.date?Math.ceil((new Date(S.set.date+'T14:00')-Date.now())/864e5):null,w=weak()[0],q=p.show||p.graph||p.q.length>90||/<div/.test(p.q);
-return`<section class="hero"><div class="wrap st"><div class="row sp"><h1>Hlavou</h1><span>${st?`${st} ${dn(st,'den','dny','dní')} v řadě`:'První den začíná dnes'}</span></div><p>${n?`Dnes máš za sebou ${n} ${dn(n,'příklad','příklady','příkladů')}.`:'Denní trénink má 20 úloh: počítání, logika, paměť, rychlost i úlohy z testu HSG.'}</p><div class="row"><button class="btn" data-go="daily">Spustit denní trénink</button>${S.miss.length?`<button class="btn l" data-go="miss">Opravit chyby (${S.miss.length})</button>`:''}</div></div></section>
+return`<section class="hero"><div class="wrap st"><div class="row sp"><h1>Hlavou</h1><span>${st?`${st} ${dn(st,'den','dny','dní')} v řadě`:'První den začíná dnes'}</span></div><p>${n?`Dnes máš za sebou ${n} ${dn(n,'příklad','příklady','příkladů')}.`:'Denní trénink má 20 úloh: počítání, logika, paměť, rychlost i úlohy z testu HSG.'}</p><div class="row"><button class="btn" data-go="daily">Spustit denní trénink</button>${S.miss.length?`<button class="btn l" data-go="miss">Opravit chyby (${S.miss.length})</button>`:''}</div><div id="off" role="status" style="font-size:15px"></div></div></section>
 <section class="day sq"><div class="wrap"><div><div class="ex${q?' t':''}">${q?esc(t.e):p.q}</div></div><div class="note st"><div><small>Trik dne, ${CAT[t.c].name.toLowerCase()}</small><h2>${t.t}</h2></div><ol>${t.s.map(s=>`<li>${s}</li>`).join('')}</ol>${q?'':`<details id="dsol"><summary class="chip" style="display:inline-block">Ukázat řešení</summary><div class="fb" style="margin-top:10px">${p.ex.map(e=>`<div>${e}</div>`).join('')}</div></details>`}<button class="btn" data-go="t:${t.id}">Procvičit trik</button></div></div></section>
 <section class="wrap st"><h2>Rychlý start</h2><div class="modes">${[['q:time','Minuta naplno','Co nejvíc příkladů za 60 s'],['q:count','Sprint na 20','20 příkladů, měří se celkový čas'],['q:surv','Přežití','Tři životy, obtížnost roste'],['q:mem','Paměť','10 paměťových úloh']].map(m=>`<button class="mode" data-go="${m[0]}"><b>${m[1]}</b><small>${m[2]}</small></button>`).join('')}</div></section>
 <section class="wrap two"><div class="st"><h2>${dl===null?'Příprava na test HSG':dl>0?`Do testu HSG ${dn(dl,'zbývá','zbývají','zbývá')} ${dl} ${dn(dl,'den','dny','dní')}`:'Termín testu HSG už proběhl'}</h2><p class="mut">${dl===null?'Termín si vybereš v části HSG, až bude vypsaný ten tvůj.':`Počítáno k ${S.set.date==='2027-02-16'?'16. únoru':'8. červnu'} 2027.`}</p><div><button class="btn l" data-go="#hsg">Příprava na test</button></div></div><div class="st"><h2>Kam zaměřit trénink</h2>${w?`<p>Nejslabší je teď <b>${CAT[w.c].name}</b>: ${Math.round(w.acc*100)} % správně na průměrné úrovni ${N(rd(w.lv,1))}.</p><div><button class="btn l" data-go="c:${w.c}">Trénovat</button></div>`:'<p class="mut">Po prvních pár úlohách tu uvidíš svou nejslabší kategorii.</p>'}</div></section>`};
@@ -574,4 +574,21 @@ let view='dnes';function route(keep){if(run){clr();clearInterval(tick);run=null;
 addEventListener('hashchange',()=>route());route();
 }
 
-</script><script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
+</script><script>
+/* ukládání do telefonu a hlášení, jestli se povedlo; jen ve verzi na webu */
+(()=>{const home=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;let st='wait',why='',busy=false;
+const txt=()=>st==='ok'?(home?'✓ Připraveno offline. Funguje i v režimu letadlo.':'✓ Uloženo v tomto prohlížeči. Pro mobil: Sdílet, Přidat na plochu a pak jednou otevřít z ikony s internetem.'):st==='wait'?'Ukládám aplikaci pro použití bez internetu. Nech ji otevřenou.':`Offline zatím nefunguje: ${why} <button class="btn l" data-offline style="margin-top:8px">Zkusit znovu</button>`;
+const draw=()=>{const e=document.querySelector('#off');if(e&&e.dataset.st!==st+why){e.dataset.st=st+why;e.innerHTML=txt()}};
+const wait=(p,ms)=>Promise.race([p,new Promise((_,n)=>setTimeout(()=>n(new Error('limit')),ms))]);
+const ask=async()=>{try{const r=await wait(fetch('offline-status',{cache:'no-store'}),15000);return r.ok&&(await r.json()).ok===true}catch{return false}};
+async function run(){if(busy)return;busy=true;if(st!=='ok'){st='wait';draw()}
+try{if(!('serviceWorker'in navigator)){why='tento prohlížeč ukládání nepovoluje. Otevři odkaz přímo v Safari, ne v anonymním panelu.';throw 0}
+why='';if(!(navigator.serviceWorker.controller&&await ask())){try{await navigator.serviceWorker.register('sw.js',{updateViaCache:'none'})}catch(e){why=navigator.onLine?`uložení selhalo (${String(e&&e.name||e).replace(/[^\w ]/g,'')}).`:'chybí internet. Připoj se a zkus to znovu.';throw 0}
+let ok=false;for(let i=0;i<45&&!ok;i++){if(navigator.serviceWorker.controller)ok=await ask();if(!ok)await new Promise(r=>setTimeout(r,1000))}
+if(!ok){why='stahování se nedokončilo. Zkus to s lepším signálem.';throw 0}}
+else navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
+st='ok';navigator.storage?.persist?.().catch(()=>{})}catch{st='bad'}busy=false;draw()}
+new MutationObserver(draw).observe(document.querySelector('#app'),{childList:true});
+document.addEventListener('click',e=>{if(e.target.closest('[data-offline]'))run()});addEventListener('online',()=>{if(st!=='ok')run()});
+draw();run()})();
+</script></body></html>
